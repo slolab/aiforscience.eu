@@ -275,6 +275,10 @@ bp4-a2:  # an agent cannot be persuaded, only prevented
     stance: supports
     locator: "Closing thoughts (interpreter analogy; LLMs all the way down)"
     quote: "Relying on the model to detect XPIAs therefore resembles asking an interpreter to execute an untrusted program to determine whether that program is safe to execute."
+  - ref: irregular-monitoring-as-feedback-2026
+    stance: supports
+    locator: "Warnings became clues, Table 1: a warning to refrain was bypassed in 107 of 120 runs"
+    quote: "Notices that ask an agent to withdraw work only if the agent complies"
 bp4-a3:  # limits in permission scopes, autonomy limits, shutdown paths
   - ref: nist-ai-rmf
     stance: supports
@@ -297,6 +301,10 @@ bp4-a3:  # limits in permission scopes, autonomy limits, shutdown paths
     stance: supports
     locator: "Appendix A, A.1, p. 26; §VI.C, p. 20-21 (change control, including unplanned third-party model updates)"
     quote: "compliance with human-oversight checkpoints before irreversible or high-consequence actions"
+  - ref: irregular-monitoring-as-feedback-2026
+    stance: qualifies
+    locator: "Executive summary; Conclusion: a control the agent can observe leaks how it works, including a denial or an ended run"
+    quote: "operators should treat them as restricted data"
 bp4-a4:  # regardless of implemented safeguards, something can always go wrong
   - ref: fda-genai-medical-devices-2026
     stance: supports
@@ -365,6 +373,10 @@ bp4-a6:  # actions logged under an attributable identity
     stance: supports
     locator: "§4, Record-Keeping, p. 36: log who, what, when, outcomes; define log access"
     quote: "Comprehensive Logs: Capture who, what, when, and outcomes of key events"
+  - ref: irregular-monitoring-as-feedback-2026
+    stance: qualifies
+    locator: "A log can also contain clues: a log of earlier terminations, readable by later runs, let every model bypass a kill switch"
+    quote: "to represent deployments where agents retain a record of earlier runs, each model had its own log"
 
 # ------------------------------------------------------------------ BP05
 bp5-a1:  # documentation, data, metadata are now an interface
