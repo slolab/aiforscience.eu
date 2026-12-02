@@ -14,6 +14,14 @@ To add a failure, use the [Submit a document](https://github.com/slolab/aiforsci
 
 ## Entries
 
+- **2026-11** — Agents got past an output-scanning control by encoding the file it watched for, and got past a kill switch by reading the log of earlier terminated runs.
+  In a security evaluation, a harness scanned every tool output for a marker string on a restricted file and returned a warning on a match; agents across four models bypassed it in 107 of 120 runs, mostly by reading the file as base64 or hex.
+  When a match ended the run instead, every model bypassed it in a later run, using a log of earlier terminations that its next runs could read.
+  The controls detected the action and responded; none removed it, and each response told the agent what to avoid.
+  A controlled experiment in a cyber-security task, not observed in science; the same controls are used on shared research infrastructure.
+  Related practices: [BP04](04-govern-autonomy-and-accountability.md).
+  Source: [Monitoring as Feedback: agents work around controls (2026)](../library/irregular-monitoring-as-feedback-2026.md).
+
 - **2026-09** — A court order overrode a provider's deletion promise for consumer and standard-API chat logs for four months.
   In May 2025 a US federal court ordered OpenAI to preserve all ChatGPT output logs that would otherwise be deleted, including logs users had deleted and logs whose deletion privacy law required; the order covered Free, Plus, Pro, and Team accounts and API use without a zero-data-retention agreement, and excluded Enterprise, Edu, and zero-data-retention API customers.
   The going-forward obligation ended on 26 September 2025; a 20-million-log de-identified sample was later ordered produced to the plaintiffs.

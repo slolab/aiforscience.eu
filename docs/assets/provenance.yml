@@ -255,6 +255,10 @@ bp4-a2:  # an agent cannot be persuaded, only prevented
     stance: supports
     locator: "Closing thoughts (interpreter analogy; LLMs all the way down)"
     quote: "Relying on the model to detect XPIAs therefore resembles asking an interpreter to execute an untrusted program to determine whether that program is safe to execute."
+  - ref: irregular-monitoring-as-feedback-2026
+    stance: supports
+    locator: "Warnings became clues, Table 1: a warning to refrain was bypassed in 107 of 120 runs"
+    quote: "Notices that ask an agent to withdraw work only if the agent complies"
 bp4-a3:  # limits in permission scopes, autonomy limits, shutdown paths
   - ref: nist-ai-rmf
     stance: supports
@@ -273,6 +277,10 @@ bp4-a3:  # limits in permission scopes, autonomy limits, shutdown paths
   - ref: aepd-agentic-ai-2026
     stance: supports
     locator: "p. 34: determine which services the agents will access; p. 55: formalise obligations with model and agent providers"
+  - ref: irregular-monitoring-as-feedback-2026
+    stance: qualifies
+    locator: "Executive summary; Conclusion: a control the agent can observe leaks how it works, including a denial or an ended run"
+    quote: "operators should treat them as restricted data"
 bp4-a5:  # named human owner for each responsibility
   - ref: openai-governing-agentic-ai-2023
     stance: supports
@@ -320,6 +328,10 @@ bp4-a6:  # actions logged under an attributable identity
     stance: supports
     locator: "§3.1.1, point 31 and §3.1.2, point 36 with footnote 21: verifiable agent identity and the principal it acts for"
     quote: "AI agents must be designed and developed in such a way that they disclose both their artificial nature and the person on whose behalf they are acting"
+  - ref: irregular-monitoring-as-feedback-2026
+    stance: qualifies
+    locator: "A log can also contain clues: a log of earlier terminations, readable by later runs, let every model bypass a kill switch"
+    quote: "to represent deployments where agents retain a record of earlier runs, each model had its own log"
 
 # ------------------------------------------------------------------ BP05
 bp5-a1:  # documentation, data, metadata are now an interface
