@@ -15,7 +15,7 @@ sources:
     note: "The organisation deploying a model is a controller for its own processing and has to check the provider (bp11-a3)."
   - ref: library/era-living-guidelines-genai-2026.md
     locator: "§2 recommendation 3, pp. 5-6; §3 recommendation 4, p. 9 (fourth version)"
-    note: "Uploaded input may be used for other purposes such as training; researchers check who runs a tool, where, and under which privacy options, and do not upload sensitive work without assurances against re-use; organisations provide tools they govern themselves (bp11-a1, bp11-a2, bp11-a3). Non-binding, and written for tools a person uses, not agents."
+    note: "Uploaded input may be used for other purposes such as training; researchers check who runs a tool, where, and under which privacy options, and do not upload sensitive work without assurances against re-use; organisations provide tools they govern themselves (bp11-a1, bp11-a2, bp11-a3). Non-binding. The fourth version adds that a researcher who gives an agent sensitive data instructs and constrains it; that qualifies bp11-a5, which holds that instructions alone are insufficient."
   - ref: library/ref-edps-commission-m365-2024.md
     locator: "2024 decision; 2025 closure"
     note: "The provider's standard terms did not meet the institution's legal duties; compliance came from a renegotiated contract and technical measures (bp11-a3). An office suite and an EU institution, not an AI service; the decision is challenged before the General Court."
@@ -139,5 +139,6 @@ How an agent's limits are enforced in the system, and who answers for them, is [
 
 ## Change history
 
+- 2026-12-15: Source note for the Commission's living guidelines moved to the fourth version (October 2026), which addresses agents: the researcher instructs and constrains an agent given sensitive data (qualifies bp11-a5).
 - 2026-10-08: Created from the ingestion on EU data protection and AI-provider terms (Commission living guidelines, EDPB Opinion 28/2024, and decisions and guidance from the EDPS and the Dutch, German, French, and Spanish data protection authorities), in response to challenge [#33](https://github.com/slolab/aiforscience.eu/issues/33) and editor review on PR [#22](https://github.com/slolab/aiforscience.eu/pull/22).
   New practice rather than atoms on BP04, because deciding which data may go to which service is a separate action that applies to people using AI tools as well as to agents.

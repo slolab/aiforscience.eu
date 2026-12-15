@@ -24,7 +24,7 @@ The guidelines are the European Commission's non-binding recommendations to rese
 They rest on the European Code of Conduct for Research Integrity and on the High-Level Expert Group's trustworthy-AI requirements, and open with four principles: consider whether AI is the right tool, accountability stays with researchers and their institutions, confidentiality is non-negotiable, and use is disclosed.
 The fourth version addresses AI agents directly for the first time: researchers set checkpoints for critical decisions, constrain an agent's use of sensitive data, and stay legally and scientifically accountable for what it does.
 It also asks for disclosure of oversight and verification strategies, for retention of prompts, logs, and model versions where they are needed to audit the work, and warns funders about hidden prompts in submitted proposals.
-For this record the weight sits in four places: accountability and checkpoints for agents, what data may reach which tool, disclosure and retention of AI use, and AI in peer review and proposal evaluation.
+Four topics bear on the practices: accountability and checkpoints for agents, what data may reach which tool, disclosure and retention of AI use, and AI in peer review and proposal evaluation.
 
 ## Hooks, with citations
 
@@ -106,6 +106,13 @@ The document: "Researchers and organisations remain mindful that third parties m
 Relevance: confidentiality can be lost through a collaborator's or a reviewer's tool as well as through one's own ([BP11](../best-practices/11-decide-where-research-data-may-go.md) context).
 Audiences: practitioners, governance.
 
+**13. Organisations reference the guidelines and publish their own additions and exceptions.**
+Research organisations "Reference or integrate these generative AI guidelines into their general research guidelines for good research practices and ethics", and "apply these guidelines whenever possible. If needed, they could be complemented with specific additional recommendations and/or exceptions that should be published for transparency" (§3, recommendation 3, p. 9).
+The introduction adds: "Institutional users of these guidelines are encouraged to adapt them to their specific contexts and situations, keeping proportionality in mind" (§1, How to read these guidelines, p. 4).
+Relevance: an institute's own AI policy can cite the guidelines and state only its local additions and exceptions, instead of restating them.
+No practice covers this yet.
+Audiences: governance.
+
 ## Mapping to practices
 
 | Hook | Supports | In tension with |
@@ -122,29 +129,29 @@ Audiences: practitioners, governance.
 | 10 | [BP02](../best-practices/02-default-to-agent-accessibility.md) (bp2-a4); [BP11](../best-practices/11-decide-where-research-data-may-go.md) (bp11-a3); [BP04](../best-practices/04-govern-autonomy-and-accountability.md) governance tab | |
 | 11 | [BP03](../best-practices/03-register-and-vet-interfaces.md) (bp3-a6) | |
 | 12 | context for [BP11](../best-practices/11-decide-where-research-data-may-go.md) | |
+| 13 | no practice yet (institutional adoption of external guidance) | |
 
-One tension.
 Hook 8 tells the researcher to "instruct and constrain" an agent that has sensitive data.
 BP11 (bp11-a5) and BP04 (bp4-a1, bp4-a2) hold that instructions alone do not limit an agent, and that the limit belongs in the agent's technical environment.
 The guidelines' "constrain" is compatible with that; "instruct" as a sufficient means is not.
-The record keeps its position and cites hook 8 as qualifying bp11-a5.
+The practices keep their position, and hook 8 is cited as qualifying bp11-a5.
 
-One difference in framing remains from the third version.
-The guidelines put each check on the individual researcher.
-The record moves the checks for agents into the institution's contracts and the agent's configured limits, because the researcher may never see what an agent sends.
+The guidelines put each check on the individual researcher, as the third version did.
+The practices move the checks for agents into the institution's contracts and the agent's configured limits, because the researcher may never see what an agent sends.
 
 ## Proposed changes to practices
 
-Proposals for editor review.
+Proposals for editor review; all were applied on 2026-12-15.
 Citation upkeep was done in this change: the five practice pages that already cite this entry (BP01, BP02, BP07, BP10, BP11) have their locators moved to the fourth version's pages, and the existing provenance edges have their quotes and locators checked against the fourth version.
 
-- [ ] Add this entry to the `sources:` of [BP09](../best-practices/09-human-in-the-loop.md): ref `library/era-living-guidelines-genai-2026.md`, locator "§2 recommendations 1 and 6, pp. 5, 7; §5 peer review, p. 13; footnote 29, p. 17", note "Researchers set checkpoints so an agent's critical decisions are validated by them; evaluators and reviewers do not delegate the judgement of scientific merit; footnote 29 separates human-in-the-loop, human-on-the-loop, and human-in-command, and says intervention in every decision cycle is often neither possible nor desirable (bp9-a1, bp9-a2). Non-binding." Provenance edges for bp9-a1, bp9-a2, and bp9-a6 are in place.
-- [ ] Add this entry to the `sources:` of [BP04](../best-practices/04-govern-autonomy-and-accountability.md): ref as above, locator "§2 recommendations 1 and 4, pp. 5-6; §5 Agentic AI, p. 12", note "Using an agent is never a delegation of control or responsibility, and an agent acting for a researcher does not exempt them from legal responsibility (bp4-a5). Non-binding, and addressed to the researcher." Provenance edge for bp4-a5 is in place.
-- [ ] Add this entry to the `sources:` of [BP03](../best-practices/03-register-and-vet-interfaces.md): ref as above, locator "§4 recommendation 6, p. 11; footnote 22", note "Recommendation 6 for funders warns that applications and proposals may carry hidden prompts aimed at AI tools used in evaluation, and asks for rules and safeguards in the IT systems that process them (bp3-a6). Non-binding." Provenance edge for bp3-a6 is in place.
-- [ ] Optionally extend the BP07 source note to name retention: "Researchers disclose which tools were used and what they contributed, describe oversight and verification, and decide which prompts, logs, and model versions to retain based on what an audit needs (bp7-a1, bp7-a2). Non-binding." Provenance edge for bp7-a1 is in place.
-- [ ] Optionally add a sentence to the [BP09](../best-practices/09-human-in-the-loop.md) governance tab, after the peer-review line: "The same holds for funders' evaluation of proposals."
-- [ ] Optionally add an Example to [BP03](../best-practices/03-register-and-vet-interfaces.md): "A funder that screens proposals with an AI tool treats each submitted document as untrusted input: hidden text or metadata in a proposal can steer the tool's assessment, so the funder sets rules against such content and checks for it before the tool reads the file."
-- [ ] Bring the BP11 source note in line with the fourth version: replace "written for tools a person uses, not agents" with "the fourth version adds that a researcher who gives an agent sensitive data instructs and constrains it; the record holds that instructions alone are insufficient (qualifies bp11-a5)". Provenance edge for bp11-a5 (qualifies) is in place.
+- [x] Add this entry to the `sources:` of [BP09](../best-practices/09-human-in-the-loop.md): ref `library/era-living-guidelines-genai-2026.md`, locator "§2 recommendations 1 and 6, pp. 5, 7; §5 peer review, p. 13; footnote 29, p. 17", note "Researchers set checkpoints so an agent's critical decisions are validated by them; evaluators and reviewers do not delegate the judgement of scientific merit; footnote 29 separates human-in-the-loop, human-on-the-loop, and human-in-command, and says intervention in every decision cycle is often neither possible nor desirable (bp9-a1, bp9-a2). Non-binding." Provenance edges for bp9-a1, bp9-a2, and bp9-a6 are in place.
+- [x] Add this entry to the `sources:` of [BP04](../best-practices/04-govern-autonomy-and-accountability.md): ref as above, locator "§2 recommendations 1 and 4, pp. 5-6; §5 Agentic AI, p. 12", note "Using an agent is never a delegation of control or responsibility, and an agent acting for a researcher does not exempt them from legal responsibility (bp4-a5). Non-binding, and addressed to the researcher." Provenance edge for bp4-a5 is in place.
+- [x] Add this entry to the `sources:` of [BP03](../best-practices/03-register-and-vet-interfaces.md): ref as above, locator "§4 recommendation 6, p. 11; footnote 22", note "Recommendation 6 for funders warns that applications and proposals may carry hidden prompts aimed at AI tools used in evaluation, and asks for rules and safeguards in the IT systems that process them (bp3-a6). Non-binding." Provenance edge for bp3-a6 is in place.
+- [x] Optionally extend the BP07 source note to name retention: "They describe oversight and verification, and decide which prompts, logs, and model versions to retain based on what an audit needs (bp7-a1). Non-binding; retention is left to the authors." Provenance edge for bp7-a1 is in place.
+- [x] Optionally add a sentence to the [BP09](../best-practices/09-human-in-the-loop.md) governance tab, after the peer-review line: "The same holds for funders' evaluation of proposals."
+- [x] Optionally add an Example to [BP03](../best-practices/03-register-and-vet-interfaces.md): "A funder that screens proposals with an AI tool treats each submitted document as untrusted input: hidden text or metadata in a proposal can steer the tool's assessment, so the funder sets rules against such content and checks for it before the tool reads the file."
+- [x] Bring the BP11 source note in line with the fourth version: replace "written for tools a person uses, not agents" with "The fourth version adds that a researcher who gives an agent sensitive data instructs and constrains it; that qualifies bp11-a5, which holds that instructions alone are insufficient." Provenance edge for bp11-a5 (qualifies) is in place.
+- [x] Add this entry to the `sources:` of [BP08](../best-practices/08-evaluate-tools-before-trust.md): ref as above, locator "§5 Use of AI in peer review, p. 13", note "Before deploying an AI tool, editors and reviewers assess whether it is the most suitable and reliable means for the specific task (bp8-a2). Non-binding and addressed to peer review; it asks for an assessment, not a benchmark." Provenance edge for bp8-a2 is in place.
 
 No new practice is proposed; every agent-specific addition in the fourth version grounds or qualifies an existing atom.
 
@@ -155,7 +162,8 @@ The fourth version supersedes the third; quotes and page numbers here are from t
 Retention of prompts, logs, and model versions is left to the authors' judgement ("Authors decide whether ..."); the guidelines do not require it.
 The guidelines treat agents as tools a researcher operates; they do not discuss agents run by an institution or a service, where no single researcher is in a position to instruct or check them.
 They name no provider, no jurisdiction, and no contract type; "assurances that the data will not be re-used" is left to the reader to obtain.
-"Trustworthy third parties that meet EU data protection and research security requirements" (footnote 19) replaces the third version's "trusted countries"; research security and strategic autonomy (§6, p. 15) are policy context for this record, cited only where they bear on where data may go.
-The open questions on disclosure (threshold, detail, format, per output type) are left to a global reporting standard under development for the World Conference on Research Integrity 2026 (§5, pp. 12-13); the record should check it when published.
+"Trustworthy third parties that meet EU data protection and research security requirements" (footnote 19) replaces the third version's "trusted countries"; research security and strategic autonomy (§6, p. 15) are policy context for the practices, cited only where they bear on where data may go.
+The open questions on disclosure (threshold, detail, format, per output type) are left to a global reporting standard under development for the World Conference on Research Integrity 2026 (§5, pp. 12-13); the practices should be checked against it when published.
 The OECD definition of agentic AI cited in §5 (OECD AI Papers No. 56, 2026) was not reviewed for this entry.
 The environmental-impact material is cited only for its method-fit sentence.
+§3 recommendation 1 (p. 9) asks organisations to provide or facilitate training for all career levels on using generative AI; the mission lists training as in scope, and no practice covers it.

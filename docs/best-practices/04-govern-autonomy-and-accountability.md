@@ -43,6 +43,9 @@ sources:
   - ref: library/ref-copilot-word-ai-worm-2026.md
     locator: "Closing thoughts (interpreter analogy; LLMs all the way down)"
     note: "Argues that a model cannot be relied on to judge whether the content it reads is safe, because that content is already shaping the judgement, and that a second model placed in front of it inherits the same exposure; two vendor mitigations, one of them a model upgrade, did not close the class (bp4-a2). A proof of concept in a commercial productivity suite, not an incident observed in science; grounding only."
+  - ref: library/era-living-guidelines-genai-2026.md
+    locator: "§2 recommendations 1 and 4, pp. 5-6; §5 Agentic AI, p. 12 (fourth version)"
+    note: "Using an agent is never a delegation of control or responsibility, and an agent acting for a researcher does not exempt them from legal responsibility (bp4-a5). Non-binding, and addressed to the researcher."
 layer: Ecosystem
 hitl: n/a
 tags: [governance, provider, draft]
@@ -130,6 +133,7 @@ This is the consensus position across the main governance frameworks (NIST, the 
 
 ## Change history
 
+- 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp4-a5 (using an agent does not delegate control or responsibility).
 - 2026-10-08: Added a Reasons cross-reference to the new [BP11](11-decide-where-research-data-may-go.md) (where research data may go). The services an agent may send data to stay a permission scope here.
 - 2026-09-16: Challenge [#28](https://github.com/slolab/aiforscience.eu/issues/28). Extended the practitioner tab to groups that run their own infrastructure (the group is also the provider; a named owner for the machine; backup and a scoped account before write or delete access to shared storage) and added a shared-lab-server Example. No new atom: the case falls under bp4-a3 and bp4-a5.
 - 2026-09-16: Added the Copilot for Word disclosure (Måløy 2026) as a supporting source on bp4-a2, with an Example: a detector model and a model upgrade closed the reported payloads but not the class, because the model has to read the content in order to judge it.

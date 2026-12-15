@@ -31,6 +31,9 @@ sources:
   - ref: library/ref-cnil-cianum-agentic-ai-2026.md
     locator: "p. 14"
     note: "Human intervention required for actions whose consequences are judged critical, with the user choosing which actions need it (bp9-a1). Exploratory, non-binding."
+  - ref: library/era-living-guidelines-genai-2026.md
+    locator: "§2 recommendations 1 and 6, pp. 5, 7; §5 peer review, p. 13; footnote 29, p. 17 (fourth version)"
+    note: "Researchers set checkpoints so an agent's critical decisions are validated by them; evaluators and reviewers do not delegate the judgement of scientific merit; footnote 29 separates human-in-the-loop, human-on-the-loop, and human-in-command, and says intervention in every decision cycle is often neither possible nor desirable (bp9-a1, bp9-a2). Non-binding."
 layer: Operational
 hitl: in-process
 tags: [practitioner, provider, governance, draft]
@@ -78,6 +81,7 @@ comments: true
     Make stronger checks mandatory where actions have real consequences.
     Test that the oversight works in practice rather than assuming a named reviewer is enough.
     This includes peer-review integrity: confidential manuscripts should not be uploaded to external models, and reviewer AI use should be declared.
+    The same holds for funders' evaluation of proposals.
 
 ## Reasons
 
@@ -111,6 +115,7 @@ The HITL level decides where people check or intervene in a workflow, during or 
 
 ## Change history
 
+- 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp9-a1 and bp9-a2 (checkpoints for an agent's critical decisions; levels of oversight). The governance tab extends the peer-review line to funders' evaluation of proposals.
 - 2026-10-08: Added the CNIL and CIANum note on agentic AI (2026) as a supporting source on bp9-a1 (human validation for critical actions).
 - 2026-09-16: Challenge [#32](https://github.com/slolab/aiforscience.eu/issues/32). Reasons state the boundary with BP08 by purpose: the HITL level decides where people check or intervene, during or after a run; whether the tool is fit for the task is settled by evaluation, before reliance and again when the tool or task changes.
 - 2026-09-16: Added the Copilot for Word disclosure (Måløy 2026) as a supporting source on bp9-a5, with an Example: human review that does not show what the model read and changed missed both the hidden payload and the edits it caused.

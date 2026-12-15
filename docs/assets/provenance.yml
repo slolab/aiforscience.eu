@@ -709,5 +709,5 @@ bp11-a5:  # for an agent, the services it may send data to are a limit set in th
     quote: "il peut être utile de classer les actions possibles sur chaque service par niveau de risque (accès à des données, modification et suppression de donnés, envoi de données hors système et typologie de données traitées : financières, de santé, etc.)"
   - ref: era-living-guidelines-genai-2026
     stance: qualifies
-    locator: "§2 recommendation 3, p. 6: the researcher instructs and constrains an agent given sensitive data; the record holds instructions alone are insufficient"
+    locator: "§2 recommendation 3, p. 6: the researcher instructs and constrains an agent given sensitive data"
     quote: "If an AI agent is granted access to sensitive information following a suitability assessment, the researcher shall instruct and constrain potential confidentiality breaches and remain accountable for how the agent uses that sensitive information."
