@@ -2,7 +2,7 @@
 title: Screen agents for dual-use and high-consequence risk
 nav_title: "Screen for dual-use and high-consequence risk"
 practice_id: BP-10
-status: draft
+status: reviewed
 first_added: 2026-07-26
 last_reviewed: 2026-07-28
 endorsed_by: []
@@ -57,7 +57,7 @@ sources:
     note: "German regulators prefer applications that do not train on inputs, and closed systems (bp10-a5)."
 layer: Operational
 hitl: mandatory
-tags: [practitioner, provider, governance, draft]
+tags: [practitioner, provider, governance, reviewed]
 comments: true
 ---
 
@@ -132,6 +132,7 @@ In agentic workflows this means constraining and auditing what an agent can send
 
 ## Change history
 
+- 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-10-08: Added a Reasons cross-reference to the new [BP11](11-decide-where-research-data-may-go.md), which covers whether data may leave a controlled environment at all.
 - 2026-10-08: Added five supporting sources on bp10-a5 showing that training on inputs is the default on consumer tiers: the Commission's living guidelines on generative AI in research, EDPB Opinion 28/2024, Anthropic's consumer terms, the Dutch DPA's breach notices, and the German DSK guidance.
 - 2026-07-28: Added atom bp10-a5 (data under withdrawable consent cannot be authorised for irreversible third-party training or a perpetual licence, and an agent must be prevented from transmitting it for those uses), grounded in the Declaration of Helsinki and GDPR (right to withdraw; right to erasure), with the Gagneur commentary as adjacent support. Extended the tabs, Reasons, and Examples to match.

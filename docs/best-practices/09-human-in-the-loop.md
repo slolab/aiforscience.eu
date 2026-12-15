@@ -2,7 +2,7 @@
 title: State human-in-the-loop requirements explicitly
 nav_title: "State human-in-the-loop requirements"
 practice_id: BP-09
-status: draft
+status: reviewed
 first_added: 2026-07-25
 last_reviewed: 2026-09-16
 endorsed_by: []
@@ -36,7 +36,7 @@ sources:
     note: "Researchers set checkpoints so an agent's critical decisions are validated by them; evaluators and reviewers do not delegate the judgement of scientific merit; footnote 29 separates human-in-the-loop, human-on-the-loop, and human-in-command, and says intervention in every decision cycle is often neither possible nor desirable (bp9-a1, bp9-a2). Non-binding."
 layer: Operational
 hitl: in-process
-tags: [practitioner, provider, governance, draft]
+tags: [practitioner, provider, governance, reviewed]
 comments: true
 ---
 
@@ -115,6 +115,7 @@ The HITL level decides where people check or intervene in a workflow, during or 
 
 ## Change history
 
+- 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp9-a1 and bp9-a2 (checkpoints for an agent's critical decisions; levels of oversight). The governance tab extends the peer-review line to funders' evaluation of proposals.
 - 2026-10-08: Added the CNIL and CIANum note on agentic AI (2026) as a supporting source on bp9-a1 (human validation for critical actions).
 - 2026-09-16: Challenge [#32](https://github.com/slolab/aiforscience.eu/issues/32). Reasons state the boundary with BP08 by purpose: the HITL level decides where people check or intervene, during or after a run; whether the tool is fit for the task is settled by evaluation, before reliance and again when the tool or task changes.

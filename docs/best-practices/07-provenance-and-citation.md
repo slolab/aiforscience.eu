@@ -2,7 +2,7 @@
 title: Make every agent answer traceable and citable
 nav_title: "Make answers traceable and citable"
 practice_id: BP-07
-status: draft
+status: reviewed
 first_added: 2026-07-25
 last_reviewed: 2026-09-16
 endorsed_by: []
@@ -48,7 +48,7 @@ sources:
     note: "A machine-readable vocabulary for disclosing whether and how an AI system contributed to content (human-created, AI-assisted, AI-generated), bound to the content by ISCC fingerprint. Version 0.9 white paper from a company-led consortium; an emerging instance for bp7-a2, not an established standard."
 layer: Method
 hitl: optional
-tags: [practitioner, provider, governance, draft]
+tags: [practitioner, provider, governance, reviewed]
 comments: true
 ---
 
@@ -119,6 +119,7 @@ A research agent has to pass citation and retraction status through to its outpu
 
 ## Change history
 
+- 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Source note for the Commission's living guidelines moved to the fourth version (October 2026) and extended to bp7-a1 (keeping prompts, logs, and model versions where an audit needs them).
 - 2026-10-08: Added the Commission's living guidelines on generative AI in research (2026) as a supporting source on bp7-a2 (AI is not an author; substantial use disclosed).
 - 2026-09-16: Challenge [#31](https://github.com/slolab/aiforscience.eu/issues/31). Retitled from "Make provenance and citation first-class" to "Make every agent answer traceable and citable"; page slug unchanged. Added bp7-a3: sources are cited with a persistent identifier where one exists, so a reference resolves and can be checked by machine, grounded in FAIR F1 with the fabricated-citation and DOI-keyed retraction evidence. Tabs, Reasons, and Examples add the mechanism: confirm the source exists, then generate the reference from its identifier rather than letting the model write it. Added the FAIA white paper (2026) as an emerging machine-readable attribution vocabulary on bp7-a2.

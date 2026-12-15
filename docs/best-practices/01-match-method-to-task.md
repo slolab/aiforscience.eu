@@ -2,7 +2,7 @@
 title: Match the method to the task; do not default to an agent or a frontier LLM
 nav_title: "Match the method to the task"
 practice_id: BP-01
-status: draft
+status: reviewed
 first_added: 2026-07-27
 last_reviewed: 2026-09-16
 endorsed_by: []
@@ -42,7 +42,7 @@ sources:
     note: "Researchers evaluate whether and which AI tool is suited to the intended task (bp1-a1). Non-binding."
 layer: Method
 hitl: n/a
-tags: [practitioner, provider, draft]
+tags: [practitioner, provider, reviewed]
 comments: true
 ---
 
@@ -116,6 +116,7 @@ Controlled trials show forecast gains from agentic tools are frequently miscalib
 
 ## Change history
 
+- 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-10-08: Added the Commission's living guidelines on generative AI in research (2026) as a supporting source on bp1-a1 (evaluate whether and which tool suits the task).
 - 2026-09-16: Challenge [#25](https://github.com/slolab/aiforscience.eu/issues/25). Added "explainable" to bp1-a2, and a Reasons line that a hosted frontier model is a dependency the adopter does not control, so a provider's version change or model drift under the same version name can force revalidation. Grounded in Chen, Zaharia & Zou (2024) on measured behaviour drift of a hosted model; provenance edge on bp1-a2.
 - 2026-07-31: Added a costed Example from the reported Amazon cost overruns (bulk record matching through a frontier model, about $1.8m, 860% over budget, never shipped), labelled as an out-of-domain corporate case. Provenance edges added on bp1-a2 and bp1-a3.

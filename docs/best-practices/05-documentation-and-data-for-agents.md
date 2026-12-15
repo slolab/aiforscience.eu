@@ -2,7 +2,7 @@
 title: Write documentation and data for agents
 nav_title: "Write documentation and data for agents"
 practice_id: BP-05
-status: draft
+status: reviewed
 first_added: 2026-07-25
 last_reviewed: 2026-09-16
 endorsed_by: []
@@ -30,7 +30,7 @@ sources:
     note: "Structured reporting of a model's intended use, performance across conditions, and known limits."
 layer: Method
 hitl: n/a
-tags: [practitioner, provider, draft]
+tags: [practitioner, provider, reviewed]
 comments: true
 ---
 
@@ -97,6 +97,7 @@ This work also benefits the people who use the resource directly, and current an
 
 ## Change history
 
+- 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-09-16: Challenge [#29](https://github.com/slolab/aiforscience.eu/issues/29). Added bp5-a5 stating the boundary with BP02: BP02 decides whether a resource gets a maintained interface; this practice applies to every resource's documentation and metadata regardless.
 - 2026-07-27: Renumbered from BP04 to BP05 on inserting the new BP01 (match the method to the task).
 - 2026-07-27: Rewrote Examples as concrete scenarios (actor, action, outcome), including anti-patterns; kept the labelled instances (DCAT, Croissant, datasheets, model cards, Bioschemas, llms.txt).
