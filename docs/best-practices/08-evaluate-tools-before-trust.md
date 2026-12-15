@@ -31,6 +31,9 @@ sources:
   - ref: library/fda-genai-medical-devices-2026.md
     locator: "§V.A, p. 11; §V.B.2, pp. 13-14; §V.C.1, p. 15; §VI.A and §VI.C, pp. 19-21"
     note: "Proposes benchmarking the deployed configuration for a stated task, with acceptance criteria fixed before testing and adjudicators independent of the sponsor and of the model developer, also when the adjudicator is an LLM. Treats benchmarking as insufficient without confirmation in use, and re-benchmarks after any change (bp8-a1, bp8-a3, bp8-a5, bp8-a6, bp8-a7). A discussion paper on medical devices, with no legal force."
+  - ref: library/ref-deltascience-2026.md
+    locator: "Abstract; §4.1 (Table 5); §5.1"
+    note: "On 65 real scientific tasks run five times each, the top agent passed 60.0% of tasks at least once and 49.2% in all five trials, and 68.4% of zero-score runs completed and then failed scientific verification. Supports testing over repeated runs against an independent reference (bp8-a3, bp8-a5). Preprint by the benchmark's builders, not peer reviewed; the tasks are private."
 layer: Operational
 hitl: n/a
 tags: [practitioner, provider, governance, reviewed]
@@ -104,6 +107,9 @@ A person reviewing outputs without either tends to accept plausible output (auto
 
 - A team adopts a tool because it tops a public leaderboard, then finds it wrong on their own data; the leaderboard measured a different task from theirs.
 - Before relying on a tool, the adopter runs it on cases where the answer is known, checks it across repeated runs, and records where it breaks; that evidence is what justifies trusting the result.
+- A benchmark runs agents on 65 real scientific tasks, five times per task.
+  The best system passes 60.0% of the tasks in at least one run and 49.2% in all five, and 68.4% of the runs that score zero finish and return a result that fails scientific verification.
+  An adopter who tests each case once, or who counts a finished run as a pass, overestimates the tool (a preprint, not peer reviewed).
 - A tool that looked convincing in a demo is wired into a study without testing, and a confabulated value reaches an analysis before anyone checks it.
 - A provider ships evaluation evidence with the tool (tasks, metrics, error rate, known failure modes) that an adopter can reproduce, not only a feature description.
 - Red-teaming and hallucination/confabulation testing are run as the safety-and-correctness side of the same evaluation, not a separate afterthought.
@@ -117,6 +123,7 @@ A person reviewing outputs without either tends to accept plausible output (auto
 
 ## Change history
 
+- 2026-12-16: Added the DeltaScience benchmark (preprint, 2026) as a supporting source on bp8-a3 and bp8-a5, with an Example: on real scientific tasks the top agent passed 60.0% of tasks at least once in five runs and 49.2% in all five.
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp8-a2 (assess suitability and reliability before deploying a tool in peer review).
 - 2026-12-15: Added the FDA discussion paper on generative AI-enabled medical devices (2026) as a supporting source on bp8-a1, bp8-a3, bp8-a5, bp8-a6, and bp8-a7, with an Example labelled as a regulated medical instance. Atom wording unchanged.

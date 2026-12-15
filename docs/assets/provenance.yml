@@ -591,12 +591,21 @@ bp8-a3:  # no good general proxy for correctness in individual use
     stance: supports
     locator: "§V.B, p. 12 (public benchmark assets); §V.A, p. 11 (evaluate the deployed configuration, not the foundation model alone)"
     quote: "challenges with publicly available benchmarking assets due to data contamination, saturation, and lack of representativeness of real-world conditions"
+  - ref: deltascience-2026
+    stance: supports
+    locator: "§4.1: the top system passes 60.0% of tasks at least once in five trials and 49.2% in all five"
+    quote: "single-trial benchmarks systematically overstate real-world scientific reliability."
 
 bp8-a5:  # the adopter measures on representative tasks against an independent reference, and records how it fails
   - ref: fda-genai-medical-devices-2026
     stance: supports
     locator: "§V.C, p. 14; §V.C.1, p. 15 (shadow deployment); Appendix A, R.1, p. 25-26 (repeated runs, paraphrases, ordering, long conversations)"
     quote: "device benchmarking, as described above and however thorough, may not fully establish how a GenAI-enabled device will perform in real clinical use"
+  - ref: deltascience-2026
+    stance: supports
+    locator: "§5.1: share of zero-score runs by failure source, scored by an independent verifier"
+    quote: "Completed execution failing scientific verification (68.4%)"
+
 bp8-a6:  # a model does not judge its own outputs independently, nor does a same-family model; some human judgement, in proportion to the stakes
   - ref: panickssery-self-preference-2024
     stance: supports
