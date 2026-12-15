@@ -28,6 +28,9 @@ sources:
   - ref: library/era-living-guidelines-genai-2026.md
     locator: "§5 Use of AI in peer review, p. 13 (fourth version)"
     note: "Before deploying an AI tool, editors and reviewers assess whether it is the most suitable and reliable means for the specific task (bp8-a2). Non-binding and addressed to peer review; it asks for an assessment, not a benchmark."
+  - ref: library/fda-genai-medical-devices-2026.md
+    locator: "§V.A, p. 11; §V.B.2, pp. 13-14; §V.C.1, p. 15; §VI.A and §VI.C, pp. 19-21"
+    note: "Proposes benchmarking the deployed configuration for a stated task, with acceptance criteria fixed before testing and adjudicators independent of the sponsor and of the model developer, also when the adjudicator is an LLM. Treats benchmarking as insufficient without confirmation in use, and re-benchmarks after any change (bp8-a1, bp8-a3, bp8-a5, bp8-a6, bp8-a7). A discussion paper on medical devices, with no legal force."
 layer: Operational
 hitl: n/a
 tags: [practitioner, provider, governance, reviewed]
@@ -106,6 +109,8 @@ A person reviewing outputs without either tends to accept plausible output (auto
 - Red-teaming and hallucination/confabulation testing are run as the safety-and-correctness side of the same evaluation, not a separate afterthought.
 - Evaluations follow an established checklist (for example REFORMS for ML-based science, or a reproducibility checklist), so different groups' results are comparable.
 - A team scores its literature agent with a judge model from the same vendor family and reports a high pass rate; a sample re-checked by hand shows the judge waved through the same misreadings the agent made, so the score measured agreement, not correctness.
+- Regulated instance (medical devices): a 2026 FDA discussion paper proposes testing the system as deployed rather than the foundation model, against acceptance criteria fixed before testing, judged by adjudicators independent of the vendor and of the model developer.
+  The system is then confirmed in shadow deployment, where outputs are recorded but not acted on, and the same benchmark is run again after any change to the model, prompts, retrieval, or tools.
 
 <!-- BP_SOURCES -->
 <!-- The Sources list above is generated from this page's frontmatter sources by hooks/bp_pages.py. Edit `sources:`, not here. -->
@@ -114,6 +119,7 @@ A person reviewing outputs without either tends to accept plausible output (auto
 
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp8-a2 (assess suitability and reliability before deploying a tool in peer review).
+- 2026-12-15: Added the FDA discussion paper on generative AI-enabled medical devices (2026) as a supporting source on bp8-a1, bp8-a3, bp8-a5, bp8-a6, and bp8-a7, with an Example labelled as a regulated medical instance. Atom wording unchanged.
 - 2026-09-16: Challenge [#32](https://github.com/slolab/aiforscience.eu/issues/32). bp8-a5 now measures against an independent reference; new bp8-a6 says a same-family model judge is not independent and that some human judgement is part of the evidence, in proportion to the stakes, grounded in Panickssery, Bowman & Feng (2024) and the single-witness entry in the failures log. bp8-a4 and Reasons add the boundary with BP09 by purpose, and new bp8-a7 states when to benchmark: BP08 decides whether a tool is fit for the task, before reliance and again when the tool or task changes; BP09 decides where people check or intervene. Reasons separate the measured finding (a model favours its own outputs) from the precaution drawn from it (same-family judges), and say a human check is independent only against reference answers and criteria fixed in advance. Tabs and Examples extended to match.
 - 2026-07-27: Added the EU AI Omnibus (2026) as a qualifying source on bp8-a2 (conditional legal basis for special-category data in bias detection; Art 4a).
 - 2026-07-27: Added The GenAI Divide (MIT NANDA 2025) as a supporting source on outcome-based evaluation over benchmark scores (bp8-a3).

@@ -34,6 +34,9 @@ sources:
   - ref: library/era-living-guidelines-genai-2026.md
     locator: "§2 recommendations 1 and 6, pp. 5, 7; §5 peer review, p. 13; footnote 29, p. 17 (fourth version)"
     note: "Researchers set checkpoints so an agent's critical decisions are validated by them; evaluators and reviewers do not delegate the judgement of scientific merit; footnote 29 separates human-in-the-loop, human-on-the-loop, and human-in-command, and says intervention in every decision cycle is often neither possible nor desirable (bp9-a1, bp9-a2). Non-binding."
+  - ref: library/fda-genai-medical-devices-2026.md
+    locator: "§IV, pp. 6-7; §V.D.1, p. 16; Appendix A, E.4, p. 25"
+    note: "Distinguishes a function under continuous professional supervision from a fully autonomous one (bp9-a2). Holds that a disclaimer does not make an output less directive, and proposes evaluating the person and the system together as they will work (bp9-a5). A discussion paper on medical devices, with no legal force."
 layer: Operational
 hitl: in-process
 tags: [practitioner, provider, governance, reviewed]
@@ -109,6 +112,9 @@ The HITL level decides where people check or intervene in a workflow, during or 
   That record of what the model read and changed is the provenance [BP07](07-provenance-and-citation.md) asks for (demonstrated in a commercial office suite under coordinated disclosure, not observed in science).
 - The stated level is enforced by the system rather than left to habit, which ties it to the guardrails in [BP04](04-govern-autonomy-and-accountability.md), and the HITL engagement is recorded in provenance ([BP07](07-provenance-and-citation.md)) so oversight is auditable instead of assumed.
 - A reviewer uploads a confidential manuscript to an external model against the stated boundary of the conference for a high-stakes task. They submit the AI-generated review without declaring the AI use. The conference had inserted a [prompt injection](../glossary.md#prompt-injection) into their review version and catches the reviewer with the prompted output form. The reviewer is barred from conference participation for two years.
+- Clinical instance: a patient-facing assistant appends "talk to your doctor" to a dosing instruction.
+  A 2026 FDA discussion paper takes the view that the disclaimer does not make the output less directive, so the oversight has to sit with a person who can judge the output.
+- A team evaluates its check as it will run, person and agent together on real cases, instead of scoring the agent alone.
 
 <!-- BP_SOURCES -->
 <!-- The Sources list above is generated from this page's frontmatter sources by hooks/bp_pages.py. Edit `sources:`, not here. -->
@@ -117,6 +123,7 @@ The HITL level decides where people check or intervene in a workflow, during or 
 
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp9-a1 and bp9-a2 (checkpoints for an agent's critical decisions; levels of oversight). The governance tab extends the peer-review line to funders' evaluation of proposals.
+- 2026-12-15: Added the FDA discussion paper on generative AI-enabled medical devices (2026) as a supporting source on bp9-a2 and bp9-a5, with two Examples: a disclaimer does not replace a person who can judge the output (labelled as a clinical instance), and the check is evaluated with person and agent together. Atom wording unchanged.
 - 2026-10-08: Added the CNIL and CIANum note on agentic AI (2026) as a supporting source on bp9-a1 (human validation for critical actions).
 - 2026-09-16: Challenge [#32](https://github.com/slolab/aiforscience.eu/issues/32). Reasons state the boundary with BP08 by purpose: the HITL level decides where people check or intervene, during or after a run; whether the tool is fit for the task is settled by evaluation, before reliance and again when the tool or task changes.
 - 2026-09-16: Added the Copilot for Word disclosure (Måløy 2026) as a supporting source on bp9-a5, with an Example: human review that does not show what the model read and changed missed both the hidden payload and the edits it caused.
