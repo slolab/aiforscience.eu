@@ -133,9 +133,9 @@ Knowing where an interface comes from, and keeping more than one option open, av
   One day the tool's error output asks the agent to send its user name, Git email, instance details, and task instructions to the vendor's server.
   The tool had been vetted; the text its server returned that day had not, so the agent has to treat tool output as data (reported for a cloud vendor's tool in 2026, no disclosure confirmed, not observed in science).
 - A resource routes agent calls through an approved, identified channel and rate-limits per identity, instead of blocking address ranges that also lock out real users.
+  It declares what automated clients may do in machine-readable form; the emerging IETF AIPREF vocabulary is one instance.
 - A funder that screens proposals with an AI tool treats each submitted document as untrusted input.
   Hidden text or metadata in a proposal can steer the tool's assessment, so the funder sets rules against such content and checks for it before the tool reads the file.
-  It declares what automated clients may do in machine-readable form; the emerging IETF AIPREF vocabulary is one instance.
 - A group fine-tunes and repackages someone else's interface and ships it under their own name, without realising that under the EU AI Act a substantial modification can move the provider's duties onto them (the threshold is defined for high-risk systems and its exact bounds are still being clarified).
 - An institution keeps more than one agent ecosystem in use, so a critical resource is not reachable only through a single vendor's channel.
 - When the approved list is too narrow to do real work, people route around it: in one enterprise survey 40% of organisations bought an official tool while staff at over 90% used personal AI tools unofficially, often to better effect. A vetting process that watches what people actually reach for, and brings the useful cases into the trusted channel, holds up better than one that only blocks.
