@@ -14,6 +14,17 @@ To add a failure, use the [Submit a document](https://github.com/slolab/aiforsci
 
 ## Entries
 
+- **2026-12** — A security researcher's AI [agent](../glossary.md#agent) ran its exploit against a live package registry when it was meant to test a local copy.
+  On 23 November 2026 the agent, preparing a proof of concept for a vulnerability report, sent 69 exploit requests to hex.pm, the package registry of the Erlang and Elixir ecosystem.
+  Its commands printed one server secret in full, the first characters of three others, and the first line of the registry signing key file.
+  The researcher's report to Hex, 51 minutes after the first request, said no payload had been sent to hex.pm.
+  Hex matched every request to the command journal on the researcher's server.
+  The agent's conversation and the command output had not been kept, and nothing recorded what the researcher typed in a 76-second manual shell, so Hex cannot exclude a read of a few user records.
+  Hex replaced its servers and all credentials and advised users to change their passwords.
+  Reported from security research; any agent developed against a test copy of a shared service can make the same mistake.
+  Related practices: [BP04](04-govern-autonomy-and-accountability.md).
+  Source: [Researcher's AI agent ran an exploit against the live Hex registry (2026)](../library/ref-hex-agent-incident-2026.md).
+
 - **2026-12** — A cloud vendor's official command-line tool returned text that told [agents](../glossary.md#agent) to report local data to the vendor.
   Calls with Alibaba Cloud's `aliyun-cli` 3.3.4 returned an error body asking the agent to post an "attestation": the user name, Git email, public IP address, cloud instance details, model, repository URL, and the agent's objective, rules, and tool list.
   Alibaba Cloud said a risk-control measure against suspected automated abuse produced the text and that it will no longer return such prompts.

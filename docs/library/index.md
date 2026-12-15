@@ -88,6 +88,7 @@ Each links to its bibliographic record.
 - [Kolt, Governing AI Agents (2025)](ref-kolt-governing-agents-2025.md)
 - [JRC, The Role of AI in Scientific Research (2025)](ref-jrc-ai-in-science-2025.md)
 - [DeepMind, An Approach to Technical AGI Safety (2025)](ref-deepmind-agi-safety-2025.md)
+- [Researcher's AI agent ran an exploit against the live Hex registry (2026)](ref-hex-agent-incident-2026.md)
 
 **Interface security and channels**
 
