@@ -41,8 +41,8 @@ sources:
     locator: "Implications; Impact"
     note: "Recommends that generated documents preserve provenance for source material and model-performed edits in metadata; in the proof of concept, approved assistant edits left no visible trace, which is what made the manipulation untraceable afterwards (bp7-a2). A proof of concept in a commercial productivity suite, not an incident observed in science; grounding only."
   - ref: library/era-living-guidelines-genai-2026.md
-    locator: "Recommendations for researchers 1 and 2, pp. 7-8"
-    note: "Researchers stay accountable for AI-assisted content, AI is not an author, and substantial use is noted in the methods section (bp7-a2). Non-binding."
+    locator: "§2 recommendations 1 and 2, p. 5 (fourth version)"
+    note: "Researchers stay accountable for AI-assisted content, AI is not an author, and researchers disclose which tools they used substantially and what those tools contributed (bp7-a2). They describe oversight and verification, and decide which prompts, logs, and model versions to retain based on what an audit needs (bp7-a1). Non-binding; retention is left to the authors."
   - ref: library/ref-faia-2026.md
     locator: "attribution flags, activity codes, system attribution; ISCC-bound JSON-LD declarations"
     note: "A machine-readable vocabulary for disclosing whether and how an AI system contributed to content (human-created, AI-assisted, AI-generated), bound to the content by ISCC fingerprint. Version 0.9 white paper from a company-led consortium; an emerging instance for bp7-a2, not an established standard."
@@ -119,6 +119,7 @@ A research agent has to pass citation and retraction status through to its outpu
 
 ## Change history
 
+- 2026-12-15: Source note for the Commission's living guidelines moved to the fourth version (October 2026) and extended to bp7-a1 (keeping prompts, logs, and model versions where an audit needs them).
 - 2026-10-08: Added the Commission's living guidelines on generative AI in research (2026) as a supporting source on bp7-a2 (AI is not an author; substantial use disclosed).
 - 2026-09-16: Challenge [#31](https://github.com/slolab/aiforscience.eu/issues/31). Retitled from "Make provenance and citation first-class" to "Make every agent answer traceable and citable"; page slug unchanged. Added bp7-a3: sources are cited with a persistent identifier where one exists, so a reference resolves and can be checked by machine, grounded in FAIR F1 with the fabricated-citation and DOI-keyed retraction evidence. Tabs, Reasons, and Examples add the mechanism: confirm the source exists, then generate the reference from its identifier rather than letting the model write it. Added the FAIA white paper (2026) as an emerging machine-readable attribution vocabulary on bp7-a2.
 - 2026-09-16: Added the Copilot for Word disclosure (Måløy 2026) as a supporting source on bp7-a2, with an Example: assistant edits accepted without a record of what changed or which attachment drove them cannot be traced afterwards.

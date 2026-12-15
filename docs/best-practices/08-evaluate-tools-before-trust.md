@@ -25,6 +25,9 @@ sources:
   - ref: library/ref-panickssery-self-preference-2024.md
     locator: "Abstract; self-recognition correlates with self-preference"
     note: "Measured self-preference in LLM evaluators: a model scores its own outputs higher than human annotators do, and the bias grows with its ability to recognise its own text. A judge from the same family as the system under test is not independent evidence (bp8-a6)."
+  - ref: library/era-living-guidelines-genai-2026.md
+    locator: "§5 Use of AI in peer review, p. 13 (fourth version)"
+    note: "Before deploying an AI tool, editors and reviewers assess whether it is the most suitable and reliable means for the specific task (bp8-a2). Non-binding and addressed to peer review; it asks for an assessment, not a benchmark."
 layer: Operational
 hitl: n/a
 tags: [practitioner, provider, governance, draft]
@@ -109,6 +112,7 @@ A person reviewing outputs without either tends to accept plausible output (auto
 
 ## Change history
 
+- 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp8-a2 (assess suitability and reliability before deploying a tool in peer review).
 - 2026-09-16: Challenge [#32](https://github.com/slolab/aiforscience.eu/issues/32). bp8-a5 now measures against an independent reference; new bp8-a6 says a same-family model judge is not independent and that some human judgement is part of the evidence, in proportion to the stakes, grounded in Panickssery, Bowman & Feng (2024) and the single-witness entry in the failures log. bp8-a4 and Reasons add the boundary with BP09 by purpose, and new bp8-a7 states when to benchmark: BP08 decides whether a tool is fit for the task, before reliance and again when the tool or task changes; BP09 decides where people check or intervene. Reasons separate the measured finding (a model favours its own outputs) from the precaution drawn from it (same-family judges), and say a human check is independent only against reference answers and criteria fixed in advance. Tabs and Examples extended to match.
 - 2026-07-27: Added the EU AI Omnibus (2026) as a qualifying source on bp8-a2 (conditional legal basis for special-category data in bias detection; Art 4a).
 - 2026-07-27: Added The GenAI Divide (MIT NANDA 2025) as a supporting source on outcome-based evaluation over benchmark scores (bp8-a3).
