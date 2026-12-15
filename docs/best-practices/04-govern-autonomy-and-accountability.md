@@ -46,6 +46,9 @@ sources:
   - ref: library/era-living-guidelines-genai-2026.md
     locator: "§2 recommendations 1 and 4, pp. 5-6; §5 Agentic AI, p. 12 (fourth version)"
     note: "Using an agent is never a delegation of control or responsibility, and an agent acting for a researcher does not exempt them from legal responsibility (bp4-a5). Non-binding, and addressed to the researcher."
+  - ref: library/fda-genai-medical-devices-2026.md
+    locator: "§II, p. 3; §V, p. 10; §VI, pp. 19-21 (question 21); §VII.A, p. 22, footnote 24; Appendix A, A.1, p. 26"
+    note: "Lists human-oversight checkpoints before irreversible or high-consequence actions as something to test in an agent (bp4-a3), holds that evidence gathered before deployment has to be complemented by monitoring in use (bp4-a4), and asks how monitoring roles can be shared among several parties without diffusing accountability (bp4-a5). Names update notification and audit-log availability as what a model vendor's documentation could carry. A discussion paper on medical devices, with no legal force."
 layer: Ecosystem
 hitl: n/a
 tags: [governance, provider, reviewed]
@@ -88,6 +91,7 @@ comments: true
     Put the limits you promise in the system, not only in the docs, so an agent cannot exceed its scope by being told to.
     Give operators the stop, escalation, spend-cap, and shutdown controls they need, log agent actions under attributable identities, and record which role holds each responsibility.
     Roll out new agent features in stages, with clear success and go-live criteria.
+    Ask model vendors for update notification and audit-log access, and record the model version in the agent inventory.
 
 === "For governance"
 
@@ -127,6 +131,8 @@ This is the consensus position across the main governance frameworks (NIST, the 
 - An agent runs against a token ceiling set per run and an alert at half of it; when a misconfiguration sends it looping over the same records, it stops at the ceiling instead of billing for months against a budget that existed only on paper.
 - A new agent feature goes live for low-risk cases first, with success and go-live criteria and an accepted risk limit set in advance, before any wider rollout.
 - A personal agent connected to a researcher's mail and files is entered in the institution's agent inventory and reviewed like any deployed one, because its broad access is part of the same risk.
+- A vendor updates the foundation model under a deployed agent without notice; the institution's evaluation from three months earlier no longer describes the system it is running.
+  The contract now requires notice of model updates, and the agent inventory records the model version.
 
 <!-- BP_SOURCES -->
 <!-- The Sources list above is generated from this page's frontmatter sources by hooks/bp_pages.py. Edit `sources:`, not here. -->
@@ -135,6 +141,7 @@ This is the consensus position across the main governance frameworks (NIST, the 
 
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp4-a5 (using an agent does not delegate control or responsibility).
+- 2026-12-15: Added the FDA discussion paper on generative AI-enabled medical devices (2026) as a supporting source on bp4-a3, bp4-a4, and bp4-a5, with an Example (a vendor updates the model under a deployed agent without notice) and one sentence in the providers tab on update notification, audit-log access, and the model version. Atom wording unchanged.
 - 2026-10-08: Added a Reasons cross-reference to the new [BP11](11-decide-where-research-data-may-go.md) (where research data may go). The services an agent may send data to stay a permission scope here.
 - 2026-09-16: Challenge [#28](https://github.com/slolab/aiforscience.eu/issues/28). Extended the practitioner tab to groups that run their own infrastructure (the group is also the provider; a named owner for the machine; backup and a scoped account before write or delete access to shared storage) and added a shared-lab-server Example. No new atom: the case falls under bp4-a3 and bp4-a5.
 - 2026-09-16: Added the Copilot for Word disclosure (Måløy 2026) as a supporting source on bp4-a2, with an Example: a detector model and a model upgrade closed the reported payloads but not the class, because the model has to read the content in order to judge it.
