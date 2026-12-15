@@ -2,7 +2,7 @@
 title: Design agent interfaces around user tasks, not raw endpoints
 nav_title: "Design interfaces around user tasks"
 practice_id: BP-06
-status: draft
+status: reviewed
 first_added: 2026-07-25
 last_reviewed: 2026-07-26
 endorsed_by: []
@@ -27,7 +27,7 @@ sources:
     note: 'Enterprise field evidence that tools fail on workflow fit rather than model quality: custom systems stall due to "brittle workflows ... and misalignment with day-to-day operations", and buyers want a "deep understanding of our workflow" (pg. 3, pg. 15). Out-of-domain business report; cited as external context.'
 layer: Method
 hitl: n/a
-tags: [provider, practitioner, draft]
+tags: [provider, practitioner, reviewed]
 comments: true
 ---
 
@@ -86,6 +86,7 @@ Both need to know what users are trying to do, and providers often do not, so le
 
 ## Change history
 
+- 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-07-27: Added The GenAI Divide (MIT NANDA 2025) as a supporting source on workflow fit (bp6-a1).
 - 2026-07-27: Renumbered from BP05 to BP06 on inserting the new BP01 (match the method to the task).
 - 2026-07-27: Rewrote Examples as concrete scenarios (actor, action, outcome), including an anti-pattern, replacing restatements of the practice.

@@ -2,7 +2,7 @@
 title: Govern agent autonomy and accountability
 nav_title: "Govern agent autonomy and accountability"
 practice_id: BP-04
-status: draft
+status: reviewed
 first_added: 2026-07-25
 last_reviewed: 2026-09-16
 endorsed_by: []
@@ -48,7 +48,7 @@ sources:
     note: "Using an agent is never a delegation of control or responsibility, and an agent acting for a researcher does not exempt them from legal responsibility (bp4-a5). Non-binding, and addressed to the researcher."
 layer: Ecosystem
 hitl: n/a
-tags: [governance, provider, draft]
+tags: [governance, provider, reviewed]
 comments: true
 ---
 
@@ -133,6 +133,7 @@ This is the consensus position across the main governance frameworks (NIST, the 
 
 ## Change history
 
+- 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp4-a5 (using an agent does not delegate control or responsibility).
 - 2026-10-08: Added a Reasons cross-reference to the new [BP11](11-decide-where-research-data-may-go.md) (where research data may go). The services an agent may send data to stay a permission scope here.
 - 2026-09-16: Challenge [#28](https://github.com/slolab/aiforscience.eu/issues/28). Extended the practitioner tab to groups that run their own infrastructure (the group is also the provider; a named owner for the machine; backup and a scoped account before write or delete access to shared storage) and added a shared-lab-server Example. No new atom: the case falls under bp4-a3 and bp4-a5.

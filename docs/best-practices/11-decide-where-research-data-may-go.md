@@ -2,7 +2,7 @@
 title: Decide where research data may be sent
 nav_title: "Decide where research data may be sent"
 practice_id: BP-11
-status: draft
+status: reviewed
 first_added: 2026-10-08
 last_reviewed: 2026-10-27
 endorsed_by: []
@@ -51,7 +51,7 @@ sources:
     note: "A US provider's legal director could not guarantee under oath that EU-hosted data stays out of US hands. Context for the governance tab; no atom rests on it."
 layer: Operational
 hitl: n/a
-tags: [practitioner, provider, governance, draft]
+tags: [practitioner, provider, governance, reviewed]
 comments: true
 ---
 
@@ -139,6 +139,7 @@ How an agent's limits are enforced in the system, and who answers for them, is [
 
 ## Change history
 
+- 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Source note for the Commission's living guidelines moved to the fourth version (October 2026), which addresses agents: the researcher instructs and constrains an agent given sensitive data (qualifies bp11-a5).
 - 2026-10-08: Created from the ingestion on EU data protection and AI-provider terms (Commission living guidelines, EDPB Opinion 28/2024, and decisions and guidance from the EDPS and the Dutch, German, French, and Spanish data protection authorities), in response to challenge [#33](https://github.com/slolab/aiforscience.eu/issues/33) and editor review on PR [#22](https://github.com/slolab/aiforscience.eu/pull/22).
   New practice rather than atoms on BP04, because deciding which data may go to which service is a separate action that applies to people using AI tools as well as to agents.

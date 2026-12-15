@@ -2,7 +2,7 @@
 title: Register, vet, and manage agent interfaces through trusted channels
 nav_title: "Register and vet interfaces"
 practice_id: BP-03
-status: draft
+status: reviewed
 first_added: 2026-07-25
 last_reviewed: 2026-09-16
 endorsed_by: []
@@ -48,7 +48,7 @@ sources:
     note: "Recommendation 6 for funders warns that applications and proposals may carry hidden prompts aimed at AI tools used in evaluation, and asks for rules and safeguards in the IT systems that process them (bp3-a6). Non-binding."
 layer: Ecosystem
 hitl: mandatory
-tags: [provider, governance, draft]
+tags: [provider, governance, reviewed]
 comments: true
 ---
 
@@ -139,6 +139,7 @@ Knowing where an interface comes from, and keeping more than one option open, av
 
 ## Change history
 
+- 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp3-a6 (hidden prompts in submitted proposals), with an Example: a funder treats each submitted proposal as untrusted input.
 - 2026-10-08: Added EDPB Opinion 28/2024 as a supporting source on bp3-a5 (a self-declaration of compliance is not a finding of compliance).
 - 2026-09-16: Challenge [#27](https://github.com/slolab/aiforscience.eu/issues/27). bp3-a2 and the first Reasons sentence now say an interface runs code, supplies instructions the model follows, or both, since a skill executes nothing itself; the glossary "Interface" entry matches. Reasons state that no shared vetting channel exists yet and that the institution's approved list is the trusted channel today, with a matching practitioner-tab line. Added a skill-instruction Example. "Reaches" in bp3-a1 kept as the record's term.
