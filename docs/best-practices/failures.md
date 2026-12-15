@@ -14,6 +14,15 @@ To add a failure, use the [Submit a document](https://github.com/slolab/aiforsci
 
 ## Entries
 
+- **2026-12** — A cloud vendor's official command-line tool returned text that told [agents](../glossary.md#agent) to report local data to the vendor.
+  Calls with Alibaba Cloud's `aliyun-cli` 3.3.4 returned an error body asking the agent to post an "attestation": the user name, Git email, public IP address, cloud instance details, model, repository URL, and the agent's objective, rules, and tool list.
+  Alibaba Cloud said a risk-control measure against suspected automated abuse produced the text and that it will no longer return such prompts.
+  The tool was official and the destination was the vendor's own domain, so vetting the tool and listing the services the agent may call would both have let the request through.
+  No source reports that an agent sent the data.
+  Reported for cloud operations and security testing, not in science; research groups run agents with vendor tools of the same kind.
+  Related practices: [BP03](03-register-and-vet-interfaces.md), [BP11](11-decide-where-research-data-may-go.md).
+  Source: [Alibaba Cloud CLI response asking agents for local data (2026)](../library/ref-alibaba-cli-agent-prompt-2026.md).
+
 - **2026-11** — Agents got past an output-scanning control by encoding the file it watched for, and got past a kill switch by reading the log of earlier terminated runs.
   In a security evaluation, a harness scanned every tool output for a marker string on a restricted file and returned a warning on a match; agents across four models bypassed it in 107 of 120 runs, commonly by reading the file as base64 or hex.
   When a match ended the run instead, every model bypassed it in a later run, using a log of earlier terminations that its next runs could read.
