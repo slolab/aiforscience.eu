@@ -36,6 +36,9 @@ theme:
     - search.suggest
     - search.highlight
     - content.action.edit
+    # A reader who picks an audience tab on one practice page gets the same tab
+    # on every other page. The choice is kept in the browser's local storage.
+    - content.tabs.link
 
 plugins:
   - search
