@@ -1,5 +1,5 @@
 ---
-title: Design agent interfaces around user tasks, not raw endpoints
+title: Design agent interfaces around user tasks
 nav_title: "Design interfaces around user tasks"
 practice_id: BP-06
 status: reviewed
@@ -86,6 +86,7 @@ Both need to know what users are trying to do, and providers often do not, so le
 
 ## Change history
 
+- 2026-12-16: Challenge [#30](https://github.com/slolab/aiforscience.eu/issues/30). Title shortened from "Design agent interfaces around user tasks, not raw endpoints"; the contrast with raw endpoints stays in bp6-a2, bp6-a3, and Reasons. Atom wording unchanged.
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-07-27: Added The GenAI Divide (MIT NANDA 2025) as a supporting source on workflow fit (bp6-a1).
 - 2026-07-27: Renumbered from BP05 to BP06 on inserting the new BP01 (match the method to the task).
