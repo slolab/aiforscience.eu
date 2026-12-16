@@ -97,6 +97,7 @@ Each links to its bibliographic record.
 - [Invariant Labs, MCP tool poisoning (2025)](ref-invariant-tool-poisoning-2025.md)
 - [Self-propagating prompt injection in Copilot for Word (2026)](ref-copilot-word-ai-worm-2026.md)
 - [Alibaba Cloud CLI response asking agents for local data (2026)](ref-alibaba-cli-agent-prompt-2026.md)
+- [Access-check bypass in Jupyter MCP Server (2026)](ref-jupyter-mcp-host-header-2026.md)
 - [Official MCP Registry (2025)](ref-mcp-registry-2025.md)
 - [IETF AIPREF vocabulary (draft)](ref-ietf-aipref.md)
 - [COAR survey on AI bots and crawlers (2025)](ref-coar-ai-bots-2025.md)
