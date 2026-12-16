@@ -30,7 +30,7 @@ The package's own command-line help labels the mode without authentication "NOT 
 The advisory rates the flaw critical (CVSS 4.0 score 9.3) for versions before 2.1.3, which fixes it.
 The advisory reports a proof of concept and no exploitation in use.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): the interface is a network service that runs code for the user, and a flaw in its own access check let a remote caller redirect where that code runs (bp3-a2).
   Nothing in the interface was malicious, and the first fix did not close the flaw, so a review at one version does not cover the next.
