@@ -54,7 +54,7 @@ sources:
     note: "A controlled experiment with four models: a warning to refrain was bypassed in 107 of 120 runs (bp4-a2), and a kill switch was bypassed once later runs could read a log of earlier terminations. The authors recommend treating a control's code, logs, and visible feedback as restricted data and evaluating controls for what they reveal (bp4-a3). A security-evaluation setting with one task, published as a company research post, not peer reviewed."
   - ref: library/ref-hex-agent-incident-2026.md
     locator: "Hex, Security incident follow-up (7 December 2026)"
-    note: "A security researcher's agent, meant to test a local copy of a package registry, sent 69 exploit requests to the live one (bp4-a3). The registry's operator could account for every request from the command journal and tool-call log on the researcher's server; the agent's conversation, the command output, and a manual shell session were not recorded, and those are the parts it cannot account for (bp4-a6). Security research, not a scientific workflow."
+    note: "A security researcher's agent, meant to test a local copy of a package registry, sent 69 exploit requests to the live one (bp4-a3). The registry's operator could account for every request from the command journal on the researcher's server; the agent's conversation, the command output, and a manual shell session were not recorded, and those are the parts it cannot account for (bp4-a6). Security research, not a scientific workflow."
 layer: Ecosystem
 hitl: n/a
 tags: [governance, provider, reviewed]

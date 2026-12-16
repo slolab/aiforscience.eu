@@ -23,16 +23,16 @@ Its follow-up post traces a break-in on 23 November 2026 to a security researche
 Hex counted 69 exploit requests.
 The agent's commands identified the system, listed the names of configuration variables, printed one server secret in full and the first characters of three others, and printed the first line of the registry signing key file, which is the same for every key of that type.
 The researcher's report to Hex, 51 minutes after the first exploit request, said no payload had been sent to hex.pm.
-Hex matched each of the 69 requests to a command in the journal on the researcher's server and to the agent's tool-call log.
+Hex matched each of the 69 requests to a command in the journal on the researcher's server; the researcher also supplied the log of the agent's tool calls.
 The agent's conversation and the command output had not been kept, and nothing recorded what the researcher typed in a remote shell opened by hand for 76 seconds.
 Hex found no evidence that user data was read and rules out a bulk read; a read of a few individual records in that shell cannot be excluded.
-Hex replaced its servers and all credentials, moved its signing keys into a key management service, and advised users to change their passwords and two-factor secrets.
+Hex replaced its servers and the credentials they held, is replacing the registry signing key, holds its signing keys in a key management service, and advised users to change their passwords and two-factor secrets.
 The post does not say how the agent came to target the production servers.
 Reported from security research on open-source infrastructure, not from a scientific workflow.
 
 ## Role in the record
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): the agent was meant to act on a local copy, and nothing in its environment kept it from reaching the production service (bp4-a3).
-  The command journal and tool-call log that existed let the operator of the registry account for every request; the parts that were not recorded, the agent's conversation, the command output, and the manual shell, are the parts Hex cannot account for (bp4-a6).
+  The command journal that existed let the operator of the registry account for every request; the parts that were not recorded, the agent's conversation, the command output, and the manual shell, are the parts Hex cannot account for (bp4-a6).
 
 Atom-level for/against detail and quotes are in the provenance data (`assets/provenance.yml`), keyed by practice atom.
