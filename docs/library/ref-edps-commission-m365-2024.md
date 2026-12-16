@@ -30,7 +30,7 @@ The Commission renegotiated the licensing agreement: data types and purposes spe
 The EDPS summarised: "Through updated contractual, technical, and organisational measures, it has ensured that Microsoft and sub-processors process data solely based on documented instructions and only for specified purposes in the public interest" (press release, p. 1).
 The Commission (Case T-262/24) and Microsoft Ireland (Case T-265/24) challenged the 2024 decision before the General Court; the editor should check the current status of those cases before relying on the decision's legal reasoning.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md) (bp4-a1): compliance was reached through contract terms and technical and organisational measures, not through written policy; the provider's standard terms did not meet the institution's legal duties until they were renegotiated.
 - Grounds [BP11](../best-practices/11-decide-where-research-data-may-go.md) (bp11-a3): the largest EU institution needed a bespoke contract to use a US cloud suite lawfully. A research institution using an AI service under consumer or standard terms is in the position the Commission was found to be in.

@@ -20,7 +20,7 @@ comments: true
 
 A report on technical approaches to AGI safety and security. It sets out system-level controls that assume the model cannot be fully trusted.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): system-level controls (access control, monitoring, action restrictions) treating the model as untrusted.
 

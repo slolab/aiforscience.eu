@@ -4,7 +4,7 @@ title: Governance
 
 # Governance
 
-The record is open for input and curated for output.
+The practices are open for input and curated for output.
 Anyone can propose, challenge, or discuss.
 A small editor group decides what is merged.
 

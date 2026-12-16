@@ -22,9 +22,9 @@ The official record of a hearing in which the rapporteur asked Microsoft France'
 The answer: "Non, je ne peux pas le garantir, mais, encore une fois, cela ne s'est encore jamais produit" (No, I cannot guarantee it, but, once again, this has never yet happened).
 The witness described the process for contesting requests the company considers unfounded, and stated that requests it is legally compelled to honour must be complied with, while it tries to notify the customer.
 
-## Role in the record
+## Role in the practices
 
 - Context for the [BP11](../best-practices/11-decide-where-research-data-may-go.md) governance tab: a US provider's own legal director confirms, on the record, that EU hosting does not remove the reach of US legal process. It is the practical counterpart of the [EDPB-EDPS CLOUD Act assessment](ref-edpb-edps-cloud-act-2019.md).
-- Limits: the hearing concerns a general cloud suite sold to the French public sector, not an AI service, and one provider. The point transfers to any service run by a provider under US jurisdiction; the record does not extend it further than that.
+- Limits: the hearing concerns a general cloud suite sold to the French public sector, not an AI service, and one provider. The point transfers to any service run by a provider under US jurisdiction; the practices do not extend it further than that.
 
 Atom-level for/against detail and quotes are in the provenance data (`assets/provenance.yml`), keyed by practice atom.

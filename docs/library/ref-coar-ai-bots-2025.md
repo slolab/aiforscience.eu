@@ -20,7 +20,7 @@ comments: true
 
 A survey of open access repositories on the impact of AI bots and crawlers. It reports how repositories experience and respond to automated traffic.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP02](../best-practices/02-default-to-agent-accessibility.md): open resources face heavy automated load and blunt blocking also blocks real users.
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): the case for identified, shapeable agent traffic.

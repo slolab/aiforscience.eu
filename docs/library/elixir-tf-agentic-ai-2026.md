@@ -33,7 +33,7 @@ Pioneers should be enabled ('the best you can do is get out of their way') and o
 Learning from them is what yields the good practices below.
 Settlers are far more numerous, coming in after the pioneers have moved on, to build something sustainable."
 (Best Practice, framing paragraph).
-Relevance: an operating principle for how the record is made, adopted in [the mission](../about/mission.md); it is not itself a practice.
+Relevance: an operating principle for how the practices are made, adopted in [the mission](../about/mission.md); it is not itself a practice.
 Audiences: practitioners, providers, governance.
 
 **2.

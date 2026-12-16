@@ -106,12 +106,12 @@ Audiences: practitioners, providers, governance.
 | 12 | [BP-01](../best-practices/01-match-method-to-task.md) | |
 
 No direct tension with an existing practice.
-The review sits upstream of the record: it argues that the expected net benefit of an agentic method should be quantified and tested before it is committed to.
+The review sits upstream of the practices: it argues that the expected net benefit of an agentic method should be quantified and tested before it is committed to.
 That planning step is an extension of choosing the method for the task ([BP-01](../best-practices/01-match-method-to-task.md)), so it is proposed as a note on that page rather than a new practice.
 
 ## Proposed changes to practices
 
-To follow the anti-bloat rule (merge rather than add), the planning point is woven into [BP-01](../best-practices/01-match-method-to-task.md) rather than made a new practice, and this review is cited as downweighted external context throughout, not as a driver of change. The author is a contributor to this record, so the document should not carry more weight than the independent evidence it aggregates.
+To follow the anti-bloat rule (merge rather than add), the planning point is woven into [BP-01](../best-practices/01-match-method-to-task.md) rather than made a new practice, and this review is cited as downweighted external context throughout, not as a driver of change. The author is a contributor to this site, so the document should not carry more weight than the independent evidence it aggregates.
 
 - [x] Add a "what it looks like in practice" note on [BP-01](../best-practices/01-match-method-to-task.md), with no change to the practice statement wording: choosing a method includes deciding whether to adopt at all, so state the net benefit you expect before committing, quantified against a baseline and with human oversight cost deducted, and do not assume an average headline gain applies to your users; re-measure the realised outcome against that expectation. This extends "you cannot pick the right method without first understanding the task" to include understanding the expected net benefit. Applied 2026-07-27 (Reasons and Examples note).
 - [x] Add this review as a supporting/context source to [BP-01](../best-practices/01-match-method-to-task.md): treatment effects are heterogeneous and task-dependent (constrained tasks sped up, expert high-context work slowed), so method fit is decided per task and per user population, not by an average gain. Atoms bp1-a1, bp1-a3. Applied 2026-07-27.

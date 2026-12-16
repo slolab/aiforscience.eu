@@ -20,7 +20,7 @@ comments: true
 
 Engineering guidance on using code execution with MCP. It measures the token cost of exposing one tool per endpoint and presents progressive disclosure as a remedy.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP06](../best-practices/06-design-around-user-tasks.md): quantifies the token cost of per-endpoint tool use; progressive disclosure as an alternative remedy.
 

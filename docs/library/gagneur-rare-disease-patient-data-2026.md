@@ -72,7 +72,7 @@ Audiences: practitioners, providers, governance.
 | 6 | [BP02](../best-practices/02-default-to-agent-accessibility.md) (bp2-a4); context for [BP07](../best-practices/07-provenance-and-citation.md) | |
 
 No direct contradictions with the current practices.
-The article exposed a gap rather than a conflict: the record governed agent autonomy, access, and oversight, but had no explicit line on irreversible data commitments.
+The article exposed a gap rather than a conflict: the practices governed agent autonomy, access, and oversight, but had no explicit line on irreversible data commitments.
 That gap is now filled by [BP10](../best-practices/10-screen-dual-use-high-consequence.md) atom bp10-a5, which the article supports as adjacent evidence (the revocable-consent argument itself is grounded on the Declaration of Helsinki and GDPR, not on this commentary).
 
 ## Proposed changes to practices

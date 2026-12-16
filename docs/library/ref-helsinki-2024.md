@@ -20,7 +20,7 @@ comments: true
 
 The foundational research-ethics statement for medical research involving human participants. Participation is voluntary, and a participant may withdraw consent at any time without reprisal.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md) (bp10-a5): because a participant can withdraw at any time, data held under that consent cannot be committed to a use that could not later honour a withdrawal, such as irreversible model training.
 

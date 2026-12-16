@@ -21,7 +21,7 @@ comments: true
 A survey of data leakage as a failure mode in ML-based science, found across 294 papers in 17 fields.
 Leakage produces over-optimistic performance that does not reproduce.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP01](../best-practices/01-match-method-to-task.md): reaching for a model where the method does not fit the task produces non-reproducible, over-optimistic results, one of the avoidable failure modes the practice warns against.
 

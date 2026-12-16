@@ -20,7 +20,7 @@ comments: true
 
 A voluntary framework for managing AI risk across a GOVERN, MAP, MEASURE, MANAGE cycle. The Generative AI Profile adds guidance specific to generative systems, including a system inventory and stop-build authority.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): defined roles and accountability, an agent inventory, and go/no-go authority.
 - Grounds [BP09](../best-practices/09-human-in-the-loop.md): oversight calibrated to the risk level.

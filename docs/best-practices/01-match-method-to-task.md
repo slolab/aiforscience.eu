@@ -36,7 +36,7 @@ sources:
     note: "Enterprise field evidence that task type, not model capability, decides fit: users prefer AI for simple work but humans by 9-to-1 for complex or long-term work (§4.3, pg. 13). Out-of-domain business report; cited as external context."
   - ref: library/expectation-realisation-gap-2026.md
     locator: "Heterogeneity as the default; controlled trials on miscalibrated, task-dependent benefit"
-    note: "Review of controlled trials finding that forecast gains from agentic tools are miscalibrated and heterogeneous: constrained tasks sped up while expert high-context work was slowed, so method fit is decided per task and per user rather than by an average gain. Downweighted external context; the author is a contributor to this record."
+    note: "Review of controlled trials finding that forecast gains from agentic tools are miscalibrated and heterogeneous: constrained tasks sped up while expert high-context work was slowed, so method fit is decided per task and per user rather than by an average gain. Downweighted external context; the author is a contributor to this site."
   - ref: library/era-living-guidelines-genai-2026.md
     locator: "§1 principles, p. 4; §2 recommendation 5, p. 6 (fourth version)"
     note: "Researchers evaluate whether and which AI tool is suited to the intended task (bp1-a1). Non-binding."

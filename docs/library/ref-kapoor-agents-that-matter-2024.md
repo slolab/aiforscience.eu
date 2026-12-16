@@ -21,7 +21,7 @@ comments: true
 An analysis of how agent benchmarks are reported.
 It shows that evaluating accuracy alone, without cost, rewards needlessly complex and expensive agents, and that cost-controlled evaluation lets much simpler baselines match state-of-the-art accuracy.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP01](../best-practices/01-match-method-to-task.md): once cost is measured, complex agents often do not beat simple baselines, so an agent is not the default choice for a task.
 

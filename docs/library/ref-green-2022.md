@@ -20,7 +20,7 @@ comments: true
 
 A study of policies that mandate human oversight of algorithms. It finds these mandates frequently fail to deliver the protections claimed for them.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP09](../best-practices/09-human-in-the-loop.md): a qualification on stated human-in-the-loop, showing oversight mandates often do not deliver their intended protections.
 

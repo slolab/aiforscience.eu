@@ -20,7 +20,7 @@ comments: true
 
 A set of principles for making data findable, accessible, interoperable, and reusable by machines as well as people. Machine-actionability is the founding motivation.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP02](../best-practices/02-default-to-agent-accessibility.md): machine-actionability as the general goal behind default agent-accessibility. The Accessible principle permits authentication, so "accessible" never meant "open without limit".
 - Grounds [BP05](../best-practices/05-documentation-and-data-for-agents.md): documentation and metadata as an interface machines operate from.

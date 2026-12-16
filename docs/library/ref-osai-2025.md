@@ -20,7 +20,7 @@ comments: true
 
 A community framework, the Open and Sustainable AI (OSAI) recommendations, addressing reproducibility and reusability of AI outputs in the life sciences. It maps its recommendations across the components of the AI ecosystem so that data, software, and models can be shared, reproduced, and reused transparently.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP05](../best-practices/05-documentation-and-data-for-agents.md): openness and documentation that make data, software, and models reusable in line with FAIR.
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md): reproducibility and traceability of AI-related work.

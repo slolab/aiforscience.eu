@@ -146,7 +146,7 @@ def repo_slug() -> str:
 
 
 # --------------------------------------------------------------------------- #
-# reading the record
+# reading the practices
 # --------------------------------------------------------------------------- #
 
 @dataclass
@@ -382,7 +382,7 @@ def change_sentences(changes: Changes) -> list[str]:
         lines.append(f"Also updated: {join_and(changes.other_pages)}.")
 
     if not lines:
-        lines.append(f"No changes to the record since {changes.previous}.")
+        lines.append(f"No changes to the practices since {changes.previous}.")
     return lines
 
 
@@ -428,7 +428,7 @@ def practice_list(practices: dict[str, Practice]) -> list[str]:
 
 def render_notes(practices: dict[str, Practice], changes: Changes) -> str:
     if changes.previous is None:
-        summary = ["First dated snapshot of the record.", contents_sentence(practices)]
+        summary = ["First dated snapshot of the practices.", contents_sentence(practices)]
     else:
         summary = change_sentences(changes)
     return "\n".join(

@@ -41,7 +41,7 @@ Article 2(6) excludes AI systems and models developed and put into service for t
 However, if those systems are put into service or their outputs are being used for other purposes than for the sole purpose of scientific research and development, the relevant transparency obligations in Article 50 AI Act would still need to be complied with" (§2.4.2, point 21).
 The exclusion is "without prejudice to applicable research ethical standards and EU data protection and other legislation" (§2.4.2, point 21).
 The worked example: researchers who build an interactive system to study whether people can tell AI from humans in spoken interaction owe no disclosure under Article 50(1) or 50(2), but they do once the same system is put into service for any other purpose (§2.4.2, point 21).
-Relevance: most scientific use of agents sits outside Article 50, so the record's practices rest on scientific grounds rather than on this legal duty; the duty returns when a research tool is offered to others.
+Relevance: most scientific use of agents sits outside Article 50, so the practices rest on scientific grounds rather than on this legal duty; the duty returns when a research tool is offered to others.
 Audiences: practitioners, providers, governance.
 
 **3. Pre-market research and development is excluded, testing in real-world conditions is not.**
@@ -104,7 +104,7 @@ Audiences: governance, providers.
 | 9 | [BP04](../best-practices/04-govern-autonomy-and-accountability.md) (bp4-a5) | |
 
 Hook 2 is the one tension, and it runs the other way from most: the guidelines confirm that scientists doing research are largely outside this obligation.
-The record's practices are not restatements of Article 50 and should not be presented as compliance advice.
+The practices are not restatements of Article 50 and should not be presented as compliance advice.
 They hold for scientific reasons, and Article 50 shows that a regulator independently arrived at the same requirements for the cases it does cover.
 
 ## Proposed changes to practices
@@ -117,10 +117,10 @@ Not applied.
 - [ ] Add these guidelines as a source on [BP04](../best-practices/04-govern-autonomy-and-accountability.md): editorial responsibility held by a named person or function whose contact details are published (hook 9), and verifiable agent identity through electronic attestations (hook 5).
 - [ ] Add one Examples bullet on [BP09](../best-practices/09-human-in-the-loop.md) for the ordering case: an agent rewrites a passage after the human sign-off, so the review no longer covers what was published (hook 8). The rubber-stamp case is already covered by the existing volume example.
 - [ ] Add one Examples bullet on [BP07](../best-practices/07-provenance-and-citation.md) for the delegated-input case: an agent asking for approval says when the input it is acting on came from another agent rather than from the person (hook 4).
-- [ ] Record somewhere outside the practices (for example `about/how-the-record-works.md`) that the practices are not compliance requirements, since Article 2(6) puts most research use outside the Act (hook 2). Nothing on the site currently states this.
+- [ ] Record somewhere outside the practices (for example `about/how-this-site-works.md`) that the practices are not compliance requirements, since Article 2(6) puts most research use outside the Act (hook 2). Nothing on the site currently states this.
 - [x] Update [ref-eu-ai-act](ref-eu-ai-act.md) to record Article 50 and its 2 August 2026 application date, and the Article 2(6) and 2(8) research exclusions.
 - [x] Add [ref-transparency-cop-2026](ref-transparency-cop-2026.md) for the Code of Practice that Article 50(7) provides for.
-- [ ] No new practice. The guidelines ground existing practices from an official source; they add no requirement the record does not already state.
+- [ ] No new practice. The guidelines ground existing practices from an official source; they add no requirement the practices do not already state.
 
 ## Cautions and gaps
 

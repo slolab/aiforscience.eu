@@ -10,7 +10,7 @@ hide:
 
 <section class="afs-section afs-section--intro" id="what">
   <div class="afs-section__header">
-    <h2>One shared record</h2>
+    <h2>One shared set of practices</h2>
     <p>Everything cited, versioned, and open to challenge.</p>
   </div>
 
@@ -61,7 +61,7 @@ hide:
 <section class="afs-section afs-section--activity" id="activity">
   <div class="afs-section__header">
     <p class="afs-kicker">Status</p>
-    <h2>Where the record stands</h2>
+    <h2>Where the practices stand</h2>
   </div>
 
   <div class="afs-activity-stream">

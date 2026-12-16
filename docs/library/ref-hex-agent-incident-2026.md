@@ -30,7 +30,7 @@ Hex replaced its servers and the credentials they held, is replacing the registr
 The post does not say how the agent came to target the production servers.
 Reported from security research on open-source infrastructure, not from a scientific workflow.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): the agent was meant to act on a local copy, and nothing in its environment kept it from reaching the production service (bp4-a3).
   The command journal that existed let the operator of the registry account for every request; the parts that were not recorded, the agent's conversation, the command output, and the manual shell, are the parts Hex cannot account for (bp4-a6).

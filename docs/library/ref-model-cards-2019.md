@@ -20,7 +20,7 @@ comments: true
 
 A short structured document that reports a trained model's intended use, performance across conditions, and known limitations. It standardises how models are described to users and reviewers.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP05](../best-practices/05-documentation-and-data-for-agents.md): structured model documentation.
 

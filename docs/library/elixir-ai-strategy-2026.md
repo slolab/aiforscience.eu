@@ -20,7 +20,7 @@ comments: true
 
 The document is a high-level strategy in which ELIXIR sets ten priorities for supporting AI in European life sciences.
 Its stated role is to enable and coordinate rather than to provide AI models or large-scale compute: federated data access, expert-curated datasets, and community standards.
-Most of the text is organisational (aligning Nodes, coordinating the Hub, configuring EU AI Factories, securing funding) and sits outside the scope of this record.
+Most of the text is organisational (aligning Nodes, coordinating the Hub, configuring EU AI Factories, securing funding) and sits outside the scope of the practices.
 The parts that bear on how science is done concern curated AI-ready data with references to primary sources, training and testing on independent data, evaluation and validation of AI models, and responsible-AI-by-design.
 It grounds several existing practices and justifies no new one; ELIXIR-specific structures are read as examples.
 
@@ -83,7 +83,7 @@ Audiences: providers, governance.
 
 **12. Some AI applications fall under the EU AI Act high-risk category and need compliance expertise.**
 The document: "some of these applications might fall under the high-risk category, as defined by the EU AI Act" (§4, p. 5); the responsible-AI priority commits to alignment "with emerging European and international regulatory frameworks, such as the European AI Act" (§10, p. 8).
-Relevance: supports [BP04](../best-practices/04-govern-autonomy-and-accountability.md); the regulatory frame is already anchored in the record via the EU AI Act reference.
+Relevance: supports [BP04](../best-practices/04-govern-autonomy-and-accountability.md); the regulatory frame is already anchored in the practices via the EU AI Act reference.
 Audiences: governance.
 
 ## Mapping to practices
@@ -117,8 +117,8 @@ These are complementary: shared reporting standards (DOME, REFORMS) make adopter
 
 ## Cautions and gaps
 
-- The document is a high-level strategy. Most of it is organisational (Node alignment, Hub coordination, flagship-project funding, configuring EU AI Factories and Antennas, digital sovereignty, compute geopolitics) and is out of scope for this record; it is cited here only as context. It states intentions, not methods, so the hooks are directions of travel rather than tested practice.
-- Explainability and interpretability are asserted as responsible-AI pillars (§10) without an actionable method. The record has no dedicated interpretability practice, and one strategy statement does not justify creating one. Treated as grounding for BP04, not a new practice.
+- The document is a high-level strategy. Most of it is organisational (Node alignment, Hub coordination, flagship-project funding, configuring EU AI Factories and Antennas, digital sovereignty, compute geopolitics) and is out of scope for the practices; it is cited here only as context. It states intentions, not methods, so the hooks are directions of travel rather than tested practice.
+- Explainability and interpretability are asserted as responsible-AI pillars (§10) without an actionable method. The practices have no dedicated interpretability practice, and one strategy statement does not justify creating one. Treated as grounding for BP04, not a new practice.
 - [DOME](ref-dome-2021.md) and [OSAI](ref-osai-2025.md) are both added as reference works. OSAI is a preprint (arXiv:2505.16619), community guidance rather than a ratified standard; treated as grounding, not as a settled requirement.
 - The commitment to monitor and reduce the environmental impact of computational practices (Implementation roadmap, p. 9), and the Draghi Report framing behind it, touch energy and industrial policy and are out of scope; noted here only because "sustainability" is part of the OSAI framing.
 - ELIXIR-specific structures (Nodes, Hub, Platforms, Communities, Core Data Resources, the PDB/AlphaFold example) are read as examples. The practices state the general form.

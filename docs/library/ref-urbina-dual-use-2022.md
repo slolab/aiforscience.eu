@@ -20,7 +20,7 @@ comments: true
 
 A toxicity-prediction model was inverted to design toxic molecules. It generated 40,000 candidate toxic molecules, including VX and other known chemical-warfare agents, in under 6 hours.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md): the sharpest non-life-science instance that dual-use misuse capability is real, supporting screening before an agent is given reach.
 

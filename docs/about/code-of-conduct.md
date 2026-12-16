@@ -8,7 +8,7 @@ AI for Science adopts the Contributor Covenant, version 2.1, reproduced in full 
 It applies in the GitHub repository, in GitHub Discussions, on the AI for Science Google Group, on the monthly call, and at events held under the AI for Science name.
 The editor group acts as the community leaders the text refers to.
 
-Disagreement about the content of the record is wanted, and is handled in the open (see [Governance](governance.md)).
+Disagreement about the content of the practices is wanted, and is handled in the open (see [Governance](governance.md)).
 This page covers conduct, not content.
 
 ## Our Pledge

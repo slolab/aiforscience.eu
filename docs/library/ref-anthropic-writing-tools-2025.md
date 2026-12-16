@@ -20,7 +20,7 @@ comments: true
 
 Engineering guidance on how to design tools for agents. It argues for a small set of tools built around high-impact workflows rather than a tool per endpoint.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP06](../best-practices/06-design-around-user-tasks.md): tools that merely wrap existing endpoints perform worse than a few tools built for high-impact workflows.
 

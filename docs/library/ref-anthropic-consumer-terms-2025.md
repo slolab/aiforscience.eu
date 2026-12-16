@@ -26,10 +26,10 @@ The change does not apply to "Claude for Work, Claude for Government, Claude for
 The Privacy Center states: "By default, we will not use your inputs or outputs from our commercial products (e.g. Claude for Work, Anthropic API, Claude Gov, etc.) to train our models."
 The privacy policy states that personal data "is transferred to our servers in the US, or to other countries outside the European Economic Area", relying on standard contractual clauses where no adequacy decision applies.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md) (bp10-a5): a documented case where the account tier, not the data, decides whether inputs train a model and how long they are kept. A researcher working from a personal account has accepted terms under which controlled-access data cannot lawfully be placed.
 - Grounds [BP11](../best-practices/11-decide-where-research-data-may-go.md) (bp11-a2): the account tier decides training and retention. Source for the account-tier Example.
-- Limits: one provider's terms at one date; terms change, and the current text should be checked before it is relied on. The record already carries this provider's grant terms through the [Gagneur entry](gagneur-rare-disease-patient-data-2026.md); this reference concerns the consumer terms, a separate document. Other providers' consumer tiers are not documented here.
+- Limits: one provider's terms at one date; terms change, and the current text should be checked before it is relied on. The library already carries this provider's grant terms through the [Gagneur entry](gagneur-rare-disease-patient-data-2026.md); this reference concerns the consumer terms, a separate document. Other providers' consumer tiers are not documented here.
 
 Atom-level for/against detail and quotes are in the provenance data (`assets/provenance.yml`), keyed by practice atom.

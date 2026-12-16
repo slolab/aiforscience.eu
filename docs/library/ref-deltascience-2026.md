@@ -28,7 +28,7 @@ Of the runs that scored zero, 68.4% completed execution and failed scientific ve
 The authors conclude that "single-trial benchmarks systematically overstate real-world scientific reliability."
 A technical report by the benchmark's builders, not peer reviewed; the tasks are private, so a reader cannot inspect them.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP08](../best-practices/08-evaluate-tools-before-trust.md): on scientific tasks, a result from one trial overstates how often an agent succeeds, so a single score is a poor proxy for correctness in an individual application (bp8-a3).
   Two thirds of the zero-score runs finished and returned a result that failed verification, so a run that completes is not evidence of a correct result, and the failures only show against an independent reference (bp8-a5).

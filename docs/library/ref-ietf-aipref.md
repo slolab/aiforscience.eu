@@ -20,7 +20,7 @@ comments: true
 
 A vocabulary for declaring preferences to automated clients. It is an Internet-Draft, not a ratified standard.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): an emerging machine-readable way to declare access preferences to automated clients.
 

@@ -20,7 +20,7 @@ comments: true
 
 A vocabulary for describing datasets and data catalogues in a machine-readable form. It supports interoperability between catalogues on the web.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP05](../best-practices/05-documentation-and-data-for-agents.md): machine-readable dataset metadata.
 

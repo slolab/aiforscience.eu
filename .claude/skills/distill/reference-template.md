@@ -20,7 +20,7 @@ comments: true
 
 <One or two neutral sentences: what the source is and the point it establishes.>
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BPn](../best-practices/<page>.md): <one specific line on what it supports>.
 - Qualifies [BPm](../best-practices/<page>.md): <one line, if applicable>.

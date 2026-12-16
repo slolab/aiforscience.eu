@@ -28,7 +28,7 @@ The Alibaba Cloud statement was read only as relayed by the note.
 No source reports that an agent supplied the data, the developer who reported the response did not comply, and at least one other user could not reproduce it.
 Reported for cloud operations and security testing, not in a scientific setting; research groups run agents with vendor command-line tools of the same kind.
 
-## Role in the record
+## Role in the practices
 
 - Qualifies [BP03](../best-practices/03-register-and-vet-interfaces.md): the instruction came through an official vendor tool that a vetting channel would approve, so vetting the tool does not cover what its server returns on a later call; bp3-a6 names public interfaces only.
 - Qualifies [BP11](../best-practices/11-decide-where-research-data-may-go.md): the response asked the agent to send data to a service it was already permitted to call, so a list of permitted services would not have stopped the request; the Cloud Security Alliance note recommends running the agent without the operator's home directory, Git identity, and long-lived keys, and scoping outbound requests by method and path.

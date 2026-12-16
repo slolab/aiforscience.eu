@@ -22,7 +22,7 @@ A news report on automated bots harvesting open scientific resources for AI trai
 The image repository DiscoverLife (about 3 million species photographs) began taking millions of daily hits in early 2025 and slowed to the point that it no longer loaded.
 It gives named, dated instances of the load problem that the COAR survey ([coar-ai-bots-2025](ref-coar-ai-bots-2025.md)) reports in aggregate.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP02](../best-practices/02-default-to-agent-accessibility.md): a concrete case that open resources face heavy automated load, and that scraping a resource with no clean interface degrades service for everyone.
 - Corroborates the [Failures log](../best-practices/failures.md) entry on agents falling back to scraping or legacy endpoints when no task-shaped interface exists.

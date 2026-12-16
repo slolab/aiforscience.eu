@@ -20,7 +20,7 @@ comments: true
 
 An independent synthesis of frontier AI safety policies. It finds a shared capability-threshold structure across CBRN, cyber, and autonomy.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md): evidence that the high-consequence category is generic, with one capability-threshold structure recurring across domains.
 

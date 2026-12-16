@@ -4,7 +4,7 @@ title: Partners
 
 # Partners
 
-The record is shaped by the organisations that contribute to it and endorse its practices.
+The site is shaped by the organisations that contribute to it and endorse its practices.
 Endorsement is recorded per practice, not wholesale: an organisation backs the specific statements it has reviewed.
 
 ## Contributing organisations
@@ -20,12 +20,12 @@ The practices grew out of two task forces that worked in parallel: the Helmholtz
 
 ## Joining
 
-The record is designed to aggregate effort, not to compete with local and national initiatives.
+The site is designed to aggregate effort, not to compete with local and national initiatives.
 If your organisation maintains its own guidance on agentic AI in science, there are three ways to connect it, in increasing order of commitment.
 
 1. **Submit documents.** Strategy papers and reports are distilled into [Library](../library/index.md) entries that cite the original and map it to the practices.
 2. **Propose and challenge practices.** Task forces and working groups can feed their findings in through the [issue templates](https://github.com/slolab/aiforscience.eu/issues/new/choose).
-3. **Endorse practices.** After review, an organisation can be listed as endorsing specific practices, which raises the practice's status and the record's weight.
+3. **Endorse practices.** After review, an organisation can be listed as endorsing specific practices, which raises the practice's status and the weight of the practices.
 
 A group can also send one of its members into the editor group.
 That is a few hours a month, set out in full on [Become an editor](editors.md).
@@ -42,7 +42,7 @@ Endorsement is a separate, deliberate step taken by the organisation itself.
 
 Withdrawal works the same way as endorsement.
 An organisation can withdraw an endorsement at any time, and the change is recorded like any other.
-Dated releases keep the earlier state, so the record shows what was backed when.
+Dated releases keep the earlier state, so the releases show what was backed when.
 
 ## Credit
 

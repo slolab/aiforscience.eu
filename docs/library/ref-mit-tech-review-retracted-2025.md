@@ -20,7 +20,7 @@ comments: true
 
 A report finding that AI research assistants draw on and cite retracted papers. The tools present the retracted work without flagging its status.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md): evidence that AI research tools cite retracted papers without flagging them.
 

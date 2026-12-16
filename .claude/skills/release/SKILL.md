@@ -5,7 +5,7 @@ description: Cut a dated monthly snapshot of aiforscience.eu as a git tag and Gi
 
 # Cut a dated release
 
-The live site always shows the current state of the record. For citation, a
+The live site always shows the current state of the practices. For citation, a
 dated snapshot is cut monthly as a git tag and GitHub Release. Zenodo archives
 each release and mints a DOI.
 
@@ -224,7 +224,7 @@ or has no DOI line at all.
   declarative sentences.
 - Neutral coalition voice on the releases page and in the release body. The
   record speaks for its contributors collectively, never for one institution.
-- A draft-stage snapshot is legitimate. The record is living and each deposit is
+- A draft-stage snapshot is legitimate. The site is living and each deposit is
   a dated state, so do not gate a release on practices reaching `reviewed` or
   `endorsed`. Say plainly in the body which statuses the snapshot contains.
 

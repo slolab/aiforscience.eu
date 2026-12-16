@@ -20,7 +20,7 @@ comments: true
 
 A consensus set of reporting standards for machine-learning-based science. It defines what to report so results can be evaluated and reproduced.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP08](../best-practices/08-evaluate-tools-before-trust.md): consensus reporting standards for machine-learning-based science.
 

@@ -20,7 +20,7 @@ comments: true
 
 A codified US dual-use oversight instrument. It is scoped to the life sciences and is under 2025 revision.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md): a mature worked example of dual-use oversight. Because it is scoped to the life sciences and under revision, the practice is framed on the general concept, not this instrument.
 

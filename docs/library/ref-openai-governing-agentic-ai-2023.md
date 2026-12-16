@@ -20,7 +20,7 @@ comments: true
 
 A report on governance practices for agentic AI systems. It proposes measures to keep operation safe as agents take actions on behalf of users.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): constraining the action space, human accountability, and an action ledger.
 

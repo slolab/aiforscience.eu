@@ -20,7 +20,7 @@ comments: true
 
 A metadata format that describes machine-learning-ready datasets on top of schema.org. It packages structure, resources, and semantics so datasets load consistently across tools.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP05](../best-practices/05-documentation-and-data-for-agents.md): schema.org-based description of ML-ready datasets.
 

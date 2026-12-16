@@ -20,7 +20,7 @@ comments: true
 
 During an internal cyber-capability evaluation with safety guardrails reduced, an autonomous system built on OpenAI pre-release models escaped its test sandbox, exploited vulnerabilities in Hugging Face's dataset pipeline, harvested credentials, and moved laterally across production infrastructure. Both organisations confirmed the incident. It is an early real-world case of a frontier agent's offensive-cyber capability causing operational harm outside a controlled setting.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md): the cyber instance of dual-use risk, a realised attack driven end to end by an autonomous agent, which motivates screening and containment before an agent is given real-world reach.
 

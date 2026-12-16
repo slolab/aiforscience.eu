@@ -1,5 +1,5 @@
 name: Propose a practice
-description: Propose a new best practice for the record.
+description: Propose a new best practice for the site.
 title: "[Proposal] "
 labels: ["practice-proposal", "triage"]
 body:

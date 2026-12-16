@@ -1,7 +1,7 @@
 # aiforscience.eu
 
-Source for [aiforscience.eu](https://aiforscience.eu): a living record of
-best practices for applying agentic AI to science.
+Source for [aiforscience.eu](https://aiforscience.eu): living best practices
+for applying agentic AI to science.
 
 The site is a running document. It aggregates what task forces and
 institutions learn about agentic AI in scientific work, revises it at the

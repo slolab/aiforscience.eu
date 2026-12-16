@@ -1,12 +1,12 @@
-"""MkDocs hook: publish the record in AI-readable form.
+"""MkDocs hook: publish the practices in AI-readable form.
 
 Non-technical readers cannot run an MCP server, and this site hosts no chatbot.
-So the record is emitted at build time in the shapes assistants already read,
+So the site is emitted at build time in the shapes assistants already read,
 and the "Ask your own assistant" block on the short version points a reader's
 own ChatGPT or Claude at them:
 
 - ``/llms.txt``      a grouped index of the pages, per the llms.txt convention;
-- ``/llms-full.txt`` the whole record in one file, for an assistant to ingest;
+- ``/llms-full.txt`` the whole site in one file, for an assistant to ingest;
 - ``<page>.md``      a Markdown mirror beside each page's HTML, so an assistant
                      (or the "Copy as Markdown" button) can fetch one page.
 
@@ -117,12 +117,12 @@ def on_post_build(config):
     for p in _PAGES:
         pages_by_section.setdefault(p["section"], []).append(p)
 
-    # llms.txt: an index of the record, linking to the Markdown mirrors.
+    # llms.txt: an index of the site, linking to the Markdown mirrors.
     lines = [f"# {site_name}", ""]
     if site_desc:
         lines += [f"> {site_desc}", ""]
     lines += [
-        f"The full record in one file is at {abs_url('llms-full.txt')}. "
+        f"The full text in one file is at {abs_url('llms-full.txt')}. "
         "Each link below points to a single page's Markdown source.",
         "",
     ]
@@ -136,7 +136,7 @@ def on_post_build(config):
         lines.append("")
     (site_dir / "llms.txt").write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
-    # llms-full.txt: the whole record concatenated, in section order.
+    # llms-full.txt: the whole site concatenated, in section order.
     full = [f"# {site_name}", ""]
     if site_desc:
         full += [f"> {site_desc}", ""]

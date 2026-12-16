@@ -21,7 +21,7 @@ partial read produces wrong emphasis.
 
 ## Scope filter
 
-The record covers what changes how science is done. Apply this test to every
+The practices cover what changes how science is done. Apply this test to every
 candidate hook (full statement in `docs/about/mission.md`):
 
 > Would adopting this change how science is planned, performed, evaluated,
@@ -40,7 +40,7 @@ out of scope, say so in the Summary and keep the entry short.
 
 1. Read the full document. Note its structure (sections, page numbers).
 2. Read `docs/best-practices/index.md` and skim the individual practice pages
-   so the mapping step is grounded in the current state of the record.
+   so the mapping step is grounded in the current state of the practices.
 3. Create `docs/library/<slug>.md` from `template.md`. Slug: short,
    descriptive, with the publication year (example: `ec-expert-forum-2026`).
 4. Fill every section of the template:
@@ -101,7 +101,7 @@ out of scope, say so in the Summary and keep the entry short.
 - Follow the writing style section of the repository CLAUDE.md exactly: no
   em-dash asides, no "not just X but Y", no inflated adjectives, short
   declarative sentences.
-- Neutral coalition voice. The entry serves all readers of the record, not
+- Neutral coalition voice. The entry serves all readers of the site, not
   one institution. No "we", "our institute", "our strategy".
 - Quotes are verbatim and attributed with locators. Do not improve quotes.
 - If the document is internal or confidential, stop and ask. Only public or

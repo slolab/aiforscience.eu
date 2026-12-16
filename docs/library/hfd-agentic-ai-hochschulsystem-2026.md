@@ -133,4 +133,4 @@ The teaching and examination use cases (§3.2) change how teaching is run rather
 - A discussion paper described by its authors as work in progress, not peer-reviewed.
   All derived practices are `draft`.
 - EU AI Act specifics (provider versus deployer duties, risk classes) are jurisdiction-bound.
-  The record uses the underlying pattern as a general governance idea, not as legal advice.
+  The practices use the underlying pattern as a general governance idea, not as legal advice.
