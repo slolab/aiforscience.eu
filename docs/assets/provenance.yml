@@ -309,6 +309,10 @@ bp4-a3:  # limits in permission scopes, autonomy limits, shutdown paths
     stance: qualifies
     locator: "Executive summary; Conclusion: a control the agent can observe leaks how it works, including a denial or an ended run"
     quote: "operators should treat them as restricted data"
+  - ref: hex-agent-incident-2026
+    stance: supports
+    locator: "the agent was meant to act on a local copy and reached the production registry"
+    quote: "which was meant to test a local copy of hex.pm and ran against the real one."
 bp4-a4:  # regardless of implemented safeguards, something can always go wrong
   - ref: fda-genai-medical-devices-2026
     stance: supports
@@ -381,6 +385,10 @@ bp4-a6:  # actions logged under an attributable identity
     stance: qualifies
     locator: "The experiment setup (quote); A log can also contain clues: a log of earlier terminations, readable by later runs, let every model bypass a kill switch"
     quote: "to represent deployments where agents retain a record of earlier runs, each model had its own log"
+  - ref: hex-agent-incident-2026
+    stance: supports
+    locator: "all 69 exploit requests matched to the researcher's command journal; the agent's conversation, the command output, and a 76-second manual shell were not recorded"
+    quote: "A read of a few individual records in that shell can't be excluded"
 
 # ------------------------------------------------------------------ BP05
 bp5-a1:  # documentation, data, metadata are now an interface
