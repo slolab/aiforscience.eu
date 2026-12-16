@@ -55,19 +55,28 @@ out of scope, say so in the Summary and keep the entry short.
    - **Mapping to practices**: which hooks support which BP-nn, and where
      the document is in tension with a practice. Tensions are findings,
      not problems; state them plainly.
-   - **Proposed changes to practices**: a checkbox list of concrete edits the
-     document justifies (new practice, changed wording, added source, status
-     change). Where a proposal creates or reworks a practice, draft the
-     per-audience tab text (the Practitioners, Providers, Governance tabs
-     shown directly under the practice statement) as part of the proposal.
+   - **Applied in this PR**: statements, not checkboxes, of what the branch
+     already contains: the library entry, each provenance edge (atom id and
+     stance), the library index row, any failures-log entries, any reference
+     pages. Write this section last, from the diff, so it matches the branch.
+   - **For the editor**: a checkbox list, all unchecked, of the edits the
+     document justifies and an editor has to decide: practice wording, a new
+     practice, status, endorsements, an Example, a page-level source line, a
+     note on another practice. Where a proposal creates or reworks a practice,
+     draft the per-audience tab text (the Practitioners, Providers, Governance
+     tabs shown directly under the practice statement) as part of the proposal.
+     Propose a page-level source line (frontmatter `sources:`) only when the
+     source is the only support for an atom, qualifies or contradicts one, or
+     an Example comes from it. A source that adds support to an atom other
+     sources already cover stays an edge in the provenance data.
      A proposal that adds a source to a practice page gives its `ref`,
      `locator`, and `note`. The rendered bullet shows only the library title
      and the note, so when the support sits in one article, part, or companion
      document of a regulation, standard, or framework, the note names it
      ("Article 14 requires ...").
-     These are proposals for
-     human review. Never apply them to the practice pages yourself in the
-     same session unless the user asks.
+     These are proposals for human review. Never apply them to the practice
+     pages yourself in the same session unless the user asks. When the user
+     does ask, move the item to "Applied in this PR" with the date.
    - **Cautions and gaps**: what the document does not support, framings to
      avoid, honest limits.
 5. **Failures.** Scan the source for failures: things that did not work, were
@@ -80,8 +89,9 @@ out of scope, say so in the Summary and keep the entry short.
    These are observations for the editors to review, not practices; add them
    even when they do not yet map to a practice. If the source records no
    failures, do nothing here.
-6. Add the entry to the table in `docs/library/index.md` and to the `nav`
-   section of `mkdocs.yml`.
+6. Add the entry to the table in `docs/library/index.md`. Do not add it to the
+   `nav` in `mkdocs.yml`: the `not_in_nav: /library/*-*.md` rule covers
+   library pages.
 7. **Reference works and provenance.** The library is the provenance store, so
    every source used to model a practice must be findable in it. Distilled
    documents are one tier; standards, papers, and guidance cited as point
@@ -109,6 +119,8 @@ out of scope, say so in the Summary and keep the entry short.
 
 ## Output
 
-Report to the user: the new page path, the number of hooks, the proposed
-practice changes (the checklist), any tensions found, and any failures added to
-the failures log for editor review. The user reviews and opens the PR.
+Report to the user: the new page path, the number of hooks, what the branch
+applies, the open decisions for the editor (the checklist), any tensions found,
+and any failures added to the failures log for editor review. The user reviews
+and opens the PR. The PR description repeats both sections, "Applied in this
+PR" and "For the editor", with practices named in plain words.
