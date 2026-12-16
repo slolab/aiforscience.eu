@@ -165,6 +165,10 @@ bp3-a2:  # each interface runs code or supplies instructions; a point where risk
   - ref: owasp-mcp-top10
     stance: supports
     locator: "MCP03 tool poisoning"
+  - ref: jupyter-mcp-host-header-2026
+    stance: supports
+    locator: "Summary; Proof of Concept"
+    quote: "A single request with a forged `Host: localhost` header, regardless of where it actually originates, passes the check."
 bp3-a3:  # publish through a channel that lists and vets
   - ref: elixir-tf-agentic-ai-2026
     stance: supports

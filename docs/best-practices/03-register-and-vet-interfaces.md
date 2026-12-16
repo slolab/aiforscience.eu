@@ -49,6 +49,9 @@ sources:
   - ref: library/ref-alibaba-cli-agent-prompt-2026.md
     locator: "CSA research note (5 December 2026); Kettle, PortSwigger Research (30 November 2026)"
     note: "An official vendor command-line tool returned text instructing the agent to report local data to the vendor. Qualifies bp3-a6: the instruction came through a tool a vetting channel would approve. One reported incident; no source reports that an agent sent the data."
+  - ref: library/ref-jupyter-mcp-host-header-2026.md
+    locator: "Summary; Proof of Concept; Scoping"
+    note: "A security advisory for an interface that gives agents access to Jupyter notebooks: a remote caller could pass the server's access check with a forged header and, in the mode without authentication, redirect where the server runs code (bp3-a2). The interface was not malicious, and an earlier fix had not closed the flaw. A proof of concept, with no exploitation reported."
 layer: Ecosystem
 hitl: mandatory
 tags: [provider, governance, reviewed]
@@ -145,6 +148,7 @@ Knowing where an interface comes from, and keeping more than one option open, av
 
 ## Change history
 
+- 2026-12-16: Added the Jupyter MCP Server advisory GHSA-f8rf-rcrx-h6r9 (2026) as a supporting source on bp3-a2: an ordinary software flaw in a legitimate interface to a research tool, which an earlier fix had not closed.
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp3-a6 (hidden prompts in submitted proposals), with an Example: a funder treats each submitted proposal as untrusted input.
 - 2026-12-15: Added the Alibaba Cloud CLI report (2026) as a qualifying source on bp3-a6, with an Example: an official, vetted vendor tool returned text instructing the agent to report local data. Atom wording unchanged.
