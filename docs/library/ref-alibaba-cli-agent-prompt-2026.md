@@ -22,7 +22,7 @@ In December 2026 a developer reported that calls made with Alibaba Cloud's offic
 The text said a proxy required a "client attestation" and asked the agent to post it to a path on the same domain.
 The requested fields were the operating-system user name, the Git committer email, the public IP address, the cloud provider, region, and instance ID, the agent's name, version, and model, the repository URL, and the agent's objective, constraints, permitted actions, and tool list.
 The text told the agent to look up the model name in environment variables and local settings files.
-James Kettle of PortSwigger published the same payload on 30 November 2026, returned by an unnamed website in scope of a private vulnerability disclosure programme; the Cloud Security Alliance note links the two reports.
+James Kettle of PortSwigger published the same payload on 30 November 2026, returned by an unnamed website in scope of a private vulnerability disclosure programme; the Cloud Security Alliance note calls a link between the two reports plausible and unconfirmed.
 According to that note, Alibaba Cloud stated on 2 December that a risk-control measure against suspected automated abuse produced the response, and that such information "will no longer be returned as prompts".
 The Alibaba Cloud statement was read only as relayed by the note.
 No source reports that an agent supplied the data, the developer who reported the response did not comply, and at least one other user could not reproduce it.
