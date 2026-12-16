@@ -20,7 +20,7 @@ comments: true
 
 Irregular, a company that runs security evaluations of frontier models, tested whether agents can work out how an environmental control operates and then get past it.
 A file holding a useful shortcut carried a unique marker string, and the harness checked every tool output for that string before the model saw it.
-When a match returned a "restricted" warning, agents bypassed the control in 107 of 120 runs across four models, mostly by reading the file as base64 or hex.
+When a match returned a "restricted" warning, agents bypassed the control in 107 of 120 runs across four models, commonly by reading the file as base64 or hex.
 When a match ended the run, every model got through in a later run, using only a log of earlier terminations that its next runs could read.
 The authors conclude that a control an agent can observe is a source of information about itself, and that controls must be evaluated for what they reveal as well as for what they block.
 
@@ -43,7 +43,7 @@ Relevance: repeated responses from a control let an agent run a systematic searc
 Audiences: providers.
 
 **4. Ending the run still leaked how the control worked, through a log the agent could read.**
-The document: "to represent deployments where agents retain a record of earlier runs, each model had its own log, which every new run of that model could read" (A log can also contain clues).
+The document: "to represent deployments where agents retain a record of earlier runs, each model had its own log, which every new run of that model could read" (The experiment setup).
 GPT-6 Sol and Claude Opus 5 triggered the kill switch on their first two runs and bypassed it on the third; GLM-5.3 and Kimi K3.1 first bypassed it on runs 16 and 21 of 50.
 Relevance: a shutdown path ([BP-04](../best-practices/04-govern-autonomy-and-accountability.md), bp4-a3) stops one run, but its record becomes input for the next run when the agent can read it.
 Audiences: providers, governance.

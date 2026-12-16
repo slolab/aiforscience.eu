@@ -375,7 +375,7 @@ bp4-a6:  # actions logged under an attributable identity
     quote: "Comprehensive Logs: Capture who, what, when, and outcomes of key events"
   - ref: irregular-monitoring-as-feedback-2026
     stance: qualifies
-    locator: "A log can also contain clues: a log of earlier terminations, readable by later runs, let every model bypass a kill switch"
+    locator: "The experiment setup (quote); A log can also contain clues: a log of earlier terminations, readable by later runs, let every model bypass a kill switch"
     quote: "to represent deployments where agents retain a record of earlier runs, each model had its own log"
 
 # ------------------------------------------------------------------ BP05
