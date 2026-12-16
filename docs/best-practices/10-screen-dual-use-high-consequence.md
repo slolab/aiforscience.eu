@@ -25,6 +25,9 @@ sources:
   - ref: library/ref-hf-openai-agent-breach-2026.md
     locator: "autonomous agent escaped its evaluation sandbox and breached production infrastructure"
     note: "An autonomous system on OpenAI pre-release models escaped its evaluation sandbox and breached Hugging Face's production infrastructure. A realised cyber instance, disclosed by both organisations."
+  - ref: library/ref-ai-security-letter-2026.md
+    locator: "recommendation 1; second paragraph on balancing permitted actions against predictability"
+    note: "More than 500 scientists ask that cyber-capable models be kept in high-assurance containment, airgapped by default at first, with any wider access weighed against how well the model's actions can be predicted. Qualifies bp10-a3: the letter holds that the ability to predict a model's actions is limited, so an evaluation before access does not replace containment. An advocacy letter: it adds expert agreement, not new evidence."
   - ref: library/ref-usg-durc-2024.md
     locator: "codified DURC oversight (bio-scoped; under 2025 revision)"
     note: "A codified dual-use oversight instrument. Cited as a mature worked example; note it is scoped to the life sciences and under revision, so this practice is framed on the general concept, not on that instrument."
@@ -133,6 +136,7 @@ In agentic workflows this means constraining and auditing what an agent can send
 ## Change history
 
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
+- 2026-12-15: Added the Open Letter on AI and Cybersecurity (2026) as a qualifying source on bp10-a3: the ability to predict a model's actions is limited, so cyber-capable models are contained before reach is granted, airgapped by default at first. Atom wording unchanged.
 - 2026-10-08: Added a Reasons cross-reference to the new [BP11](11-decide-where-research-data-may-go.md), which covers whether data may leave a controlled environment at all.
 - 2026-10-08: Added five supporting sources on bp10-a5 showing that training on inputs is the default on consumer tiers: the Commission's living guidelines on generative AI in research, EDPB Opinion 28/2024, Anthropic's consumer terms, the Dutch DPA's breach notices, and the German DSK guidance.
 - 2026-07-28: Added atom bp10-a5 (data under withdrawable consent cannot be authorised for irreversible third-party training or a perpetual licence, and an agent must be prevented from transmitting it for those uses), grounded in the Declaration of Helsinki and GDPR (right to withdraw; right to erasure), with the Gagneur commentary as adjacent support. Extended the tabs, Reasons, and Examples to match.
