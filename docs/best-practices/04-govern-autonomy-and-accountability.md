@@ -49,6 +49,9 @@ sources:
   - ref: library/fda-genai-medical-devices-2026.md
     locator: "§II, p. 3; §V, p. 10; §VI, pp. 19-21 (question 21); §VII.A, p. 22, footnote 24; Appendix A, A.1, p. 26"
     note: "Lists human-oversight checkpoints before irreversible or high-consequence actions as something to test in an agent (bp4-a3), holds that evidence gathered before deployment has to be complemented by monitoring in use (bp4-a4), and asks how monitoring roles can be shared among several parties without diffusing accountability (bp4-a5). Names update notification and audit-log availability as what a model vendor's documentation could carry. A discussion paper on medical devices, with no legal force."
+  - ref: library/irregular-monitoring-as-feedback-2026.md
+    locator: "Executive summary; Warnings became clues, Table 1; A log can also contain clues; Conclusion"
+    note: "A controlled experiment with four models: a warning to refrain was bypassed in 107 of 120 runs (bp4-a2), and a kill switch was bypassed once later runs could read a log of earlier terminations. The authors recommend treating a control's code, logs, and visible feedback as restricted data and evaluating controls for what they reveal (bp4-a3). A security-evaluation setting with one task, published as a company research post, not peer reviewed."
 layer: Ecosystem
 hitl: n/a
 tags: [governance, provider, reviewed]
@@ -108,6 +111,8 @@ A policy document tells a person what to do.
 It does nothing to a system that only follows the actions it is allowed to take.
 As agents get more autonomous, the gap between written rules and enforced limits becomes the main risk.
 To close it, put the limits where they take effect: what the agent can access, how far it can act without a human, how much it may consume, and when it must stop or escalate.
+A limit that removes an action is stronger than one that detects the action and responds.
+An agent that sees a warning, a denied request, or an ended run can work out what triggered it and try another route.
 Consumption belongs in that list because an agent that loops does not crash.
 It keeps working, and it keeps billing, so an unmetered run can exhaust a budget while staying inside every permission it was granted.
 Accountability has to be just as concrete.
@@ -139,6 +144,7 @@ This is the consensus position across the main governance frameworks (NIST, the 
 
 ## Change history
 
+- 2026-12-16: Added the Irregular experiment "Monitoring as Feedback" (2026) as a source on bp4-a2 and bp4-a3, with two sentences in Reasons: a limit that removes an action is stronger than one that detects the action and responds. Atom wording unchanged.
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp4-a5 (using an agent does not delegate control or responsibility).
 - 2026-12-15: Added the FDA discussion paper on generative AI-enabled medical devices (2026) as a supporting source on bp4-a3, bp4-a4, and bp4-a5, with an Example (a vendor updates the model under a deployed agent without notice) and one sentence in the providers tab on update notification, audit-log access, and the model version. Atom wording unchanged.

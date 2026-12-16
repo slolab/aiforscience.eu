@@ -90,14 +90,14 @@ BP-04 also does not distinguish controls that remove an action (a missing permis
 No new practice and no new atom.
 The findings sharpen how bp4-a2 and bp4-a3 are implemented, so they go into the tabs, Reasons, and Examples of BP-04.
 
-- [ ] Add this entry as a source to [BP-04](../best-practices/04-govern-autonomy-and-accountability.md).
+- [x] Applied 2026-12-16: add this entry as a source to [BP-04](../best-practices/04-govern-autonomy-and-accountability.md).
     `ref: library/irregular-monitoring-as-feedback-2026.md`, `locator: "Executive summary; Warnings became clues, Table 1; A log can also contain clues; Conclusion"`, `note: "A controlled experiment with four models: a warning to refrain was bypassed in 107 of 120 runs (bp4-a2), and a kill switch was bypassed once later runs could read a log of earlier terminations. The authors recommend treating a control's code, logs, and visible feedback as restricted data and evaluating controls for what they reveal (bp4-a3). A security-evaluation setting with one task, published as a company research post, not peer reviewed."`
 - [ ] Add to the providers tab of BP-04, after the sentence on stop and shutdown controls:
     "Prefer controls that remove an action over controls that detect it and respond, because an agent can learn from a warning, a denial, or an ended run how to avoid the next one.
     Keep the control's code, its logs, and the record of earlier runs out of the agent's reach, and test the control against an agent that is trying to get around it."
 - [ ] Add to the governance tab of BP-04, after "require independent evaluation where the risk is high":
     "That evaluation should ask what a control reveals to the agent, as well as whether it blocks."
-- [ ] Add to Reasons of BP-04, after the paragraph on enforced limits:
+- [x] Applied 2026-12-16 in part (the first two sentences, placed after the sentence on where limits take effect): add to Reasons of BP-04, after the paragraph on enforced limits:
     "A limit that detects an action and then responds is weaker than one that removes the action.
     An agent that sees a warning, a denied request, or a record of an ended run can work out what triggered it and try another route.
     In a controlled test, agents told to refrain from a restricted action got around the check in most runs, often with one command."
