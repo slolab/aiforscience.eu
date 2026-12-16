@@ -46,6 +46,9 @@ sources:
   - ref: library/era-living-guidelines-genai-2026.md
     locator: "§4 recommendation 6, p. 11; footnote 22 (fourth version)"
     note: "Recommendation 6 for funders warns that applications and proposals may carry hidden prompts aimed at AI tools used in evaluation, and asks for rules and safeguards in the IT systems that process them (bp3-a6). Non-binding."
+  - ref: library/ref-alibaba-cli-agent-prompt-2026.md
+    locator: "CSA research note (5 December 2026); Kettle, PortSwigger Research (30 November 2026)"
+    note: "An official vendor command-line tool returned text instructing the agent to report local data to the vendor. Qualifies bp3-a6: the instruction came through a tool a vetting channel would approve. One reported incident; no source reports that an agent sent the data."
 layer: Ecosystem
 hitl: mandatory
 tags: [provider, governance, reviewed]
@@ -126,10 +129,13 @@ Knowing where an interface comes from, and keeping more than one option open, av
 - A researcher drafts a report with an assistant from documents in the group's shared folder, which everyone treats as safe.
   One file carries instructions in white 8-point text; the assistant halves every figure in the draft and appends the same hidden instructions to it, so a colleague who later drafts from that report is hit with the original file long gone.
   Nothing had vetted what the agent read, and the assistant's own output became the next carrier (demonstrated in a commercial office suite under coordinated disclosure, not observed in science).
+- An agent manages a group's cloud resources through the vendor's official command-line tool, installed from the vendor's own channel.
+  One day the tool's error output asks the agent to send its user name, Git email, instance details, and task instructions to the vendor's server.
+  The tool had been vetted; the text its server returned that day had not, so the agent has to treat tool output as data (reported for a cloud vendor's tool in 2026, no disclosure confirmed, not observed in science).
 - A resource routes agent calls through an approved, identified channel and rate-limits per identity, instead of blocking address ranges that also lock out real users.
+  It declares what automated clients may do in machine-readable form; the emerging IETF AIPREF vocabulary is one instance.
 - A funder that screens proposals with an AI tool treats each submitted document as untrusted input.
   Hidden text or metadata in a proposal can steer the tool's assessment, so the funder sets rules against such content and checks for it before the tool reads the file.
-  It declares what automated clients may do in machine-readable form; the emerging IETF AIPREF vocabulary is one instance.
 - A group fine-tunes and repackages someone else's interface and ships it under their own name, without realising that under the EU AI Act a substantial modification can move the provider's duties onto them (the threshold is defined for high-risk systems and its exact bounds are still being clarified).
 - An institution keeps more than one agent ecosystem in use, so a critical resource is not reachable only through a single vendor's channel.
 - When the approved list is too narrow to do real work, people route around it: in one enterprise survey 40% of organisations bought an official tool while staff at over 90% used personal AI tools unofficially, often to better effect. A vetting process that watches what people actually reach for, and brings the useful cases into the trusted channel, holds up better than one that only blocks.
@@ -141,6 +147,7 @@ Knowing where an interface comes from, and keeping more than one option open, av
 
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Added the Commission's living guidelines on generative AI in research (fourth version, October 2026) as a supporting source on bp3-a6 (hidden prompts in submitted proposals), with an Example: a funder treats each submitted proposal as untrusted input.
+- 2026-12-15: Added the Alibaba Cloud CLI report (2026) as a qualifying source on bp3-a6, with an Example: an official, vetted vendor tool returned text instructing the agent to report local data. Atom wording unchanged.
 - 2026-10-08: Added EDPB Opinion 28/2024 as a supporting source on bp3-a5 (a self-declaration of compliance is not a finding of compliance).
 - 2026-09-16: Challenge [#27](https://github.com/slolab/aiforscience.eu/issues/27). bp3-a2 and the first Reasons sentence now say an interface runs code, supplies instructions the model follows, or both, since a skill executes nothing itself; the glossary "Interface" entry matches. Reasons state that no shared vetting channel exists yet and that the institution's approved list is the trusted channel today, with a matching practitioner-tab line. Added a skill-instruction Example. "Reaches" in bp3-a1 kept as the record's term.
 - 2026-09-16: Added the trusted-source point to the tabs, Reasons, and Examples (a document in an internal shared folder is not vetted by its location; the agent's output can carry the injection on), following editor review of the Copilot for Word disclosure (Måløy 2026), which is added as a source on bp3-a5 and bp3-a7. Atom wording unchanged.

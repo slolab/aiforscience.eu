@@ -49,6 +49,9 @@ sources:
   - ref: library/ref-senat-microsoft-hearing-2025.md
     locator: "hearing of 10 June 2025"
     note: "A US provider's legal director could not guarantee under oath that EU-hosted data stays out of US hands. Context for the governance tab; no atom rests on it."
+  - ref: library/ref-alibaba-cli-agent-prompt-2026.md
+    locator: "CSA research note (5 December 2026), recommendations"
+    note: "A response from a service the agent was permitted to call asked the agent to post local data back to that service. Qualifies bp11-a5: a list of permitted services does not stop a request that a listed service makes itself. The Cloud Security Alliance note recommends limiting what the agent can read and scoping outbound requests by method and path. One reported incident; no source reports that an agent sent the data."
 layer: Operational
 hitl: n/a
 tags: [practitioner, provider, governance, reviewed]
@@ -132,6 +135,9 @@ How an agent's limits are enforced in the system, and who answers for them, is [
   Keeping secrets outside the directories the agent can read prevents this.
 - An agent analysing survey records runs on the institution's contracted model deployment, so the records reach only a provider under contract.
   It can also call a web search tool; its configuration lists the services it may send data to, and the search tool receives the query only, never the records.
+- An agent's configuration permits calls to a cloud vendor's service, which it needs for its task.
+  A response from that service asks the agent to post its user name, Git email, and task instructions back to it, and the list of permitted services allows the request.
+  An agent that runs without the user's home directory, Git identity, and long-lived keys has little to hand over (reported for a cloud vendor's tool in 2026, no disclosure confirmed).
 - Under the European Health Data Space, an agent working on permitted health data computes inside a secure processing environment and cannot move personal data out of it, to a model provider or anywhere else (health-data instance).
 
 <!-- BP_SOURCES -->
@@ -141,5 +147,6 @@ How an agent's limits are enforced in the system, and who answers for them, is [
 
 - 2026-12-15: Status moved from draft to reviewed, after feedback rounds with the ELIXIR community and Helmholtz colleagues and a presentation at a European Commission workshop.
 - 2026-12-15: Source note for the Commission's living guidelines moved to the fourth version (October 2026), which addresses agents: the researcher instructs and constrains an agent given sensitive data (qualifies bp11-a5).
+- 2026-12-15: Added the Alibaba Cloud CLI report (2026) as a qualifying source on bp11-a5, with an Example: a service the agent was permitted to call asked it to post local data back, so the list of permitted services did not stop the request. Atom wording unchanged.
 - 2026-10-08: Created from the ingestion on EU data protection and AI-provider terms (Commission living guidelines, EDPB Opinion 28/2024, and decisions and guidance from the EDPS and the Dutch, German, French, and Spanish data protection authorities), in response to challenge [#33](https://github.com/slolab/aiforscience.eu/issues/33) and editor review on PR [#22](https://github.com/slolab/aiforscience.eu/pull/22).
   New practice rather than atoms on BP04, because deciding which data may go to which service is a separate action that applies to people using AI tools as well as to agents.

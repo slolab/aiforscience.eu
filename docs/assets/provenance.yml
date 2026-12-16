@@ -204,6 +204,10 @@ bp3-a6:  # public interfaces vulnerable to prompt injection
     stance: supports
     locator: "Appendix A, A.1, p. 26"
     quote: "resistance to prompt injection through user inputs, retrieved content, and tool outputs"
+  - ref: alibaba-cli-agent-prompt-2026
+    stance: qualifies
+    locator: "CSA research note: the instruction came through an official vendor tool, not a public interface"
+    quote: "An official vendor CLI is not a trusted instruction source."
 bp3-a7:  # safety and omnipotence are on a tradeoff
   - ref: copilot-word-ai-worm-2026
     stance: supports
@@ -834,3 +838,6 @@ bp11-a5:  # for an agent, the services it may send data to are a limit set in th
     stance: qualifies
     locator: "§2 recommendation 3, p. 6: the researcher instructs and constrains an agent given sensitive data"
     quote: "If an AI agent is granted access to sensitive information following a suitability assessment, the researcher shall instruct and constrain potential confidentiality breaches and remain accountable for how the agent uses that sensitive information."
+  - ref: alibaba-cli-agent-prompt-2026
+    stance: qualifies
+    locator: "CSA research note, recommendations: the request went to a service the agent was permitted to call; limit what the agent can read and scope outbound requests by method and path"
