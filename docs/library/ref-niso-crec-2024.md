@@ -20,7 +20,7 @@ comments: true
 
 A recommended practice for how retractions, removals, and expressions of concern are communicated across the scholarly record. It defines consistent signals that both systems and people can act on.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md): transmitting retraction status to machine and human readers.
 

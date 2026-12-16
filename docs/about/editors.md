@@ -8,18 +8,18 @@ Agentic AI is changing extremely fast; most papers are outdated when they come o
 For best practices, a typical white paper or peer-reviewed manuscript is no longer suitable.
 Practitioners, developers, and decision-makers need up-to-date guidance in real time.
 
-This site proposes to be a mechanism for maintaining a shared record of best practices.
+This site proposes to be a mechanism for maintaining shared best practices.
 The number of practices is limited; each claim can be traced to a source, can be revised, and is snapshotted monthly with a DOI.
 Input is open: anyone can propose or challenge.
 Output is curated by a small editor group.
-The process is described in [How the record works](how-the-record-works.md), governance in [Governance](governance.md).
+The process is described in [How this site works](how-this-site-works.md), governance in [Governance](governance.md).
 
 ## Editorial tasks
 
 - Review incoming proposals and challenges, and decide whether a submission becomes a practice, is integrated into an existing practice, or is declined with a stated reason.
 - Distill submitted documents into library entries with quotes and locators.
   Drafting is AI-assisted; the editor is accountable for all decisions.
-- Keep practices current: update the [review date](how-the-record-works.md#review-date) after going through a page in full, move status from draft to reviewed, record endorsements.
+- Keep practices current: update the [review date](how-this-site-works.md#review-date) after going through a page in full, move status from draft to reviewed, record endorsements.
 - Provide a second review to change status to reviewed.
 
 Editors do not own practices individually, and editing does not commit their institution to anything.
@@ -38,7 +38,7 @@ Editors are named on this page and in the repository.
 
 ## How to join
 
-1. Read [Mission](mission.md), [How the record works](how-the-record-works.md), and [Governance](governance.md).
+1. Read [Mission](mission.md), [How this site works](how-this-site-works.md), and [Governance](governance.md).
    Fifteen minutes.
 2. Familiarise yourself with the practice pages and the library system (how practice sources are cited).
 3. Make a contribution.

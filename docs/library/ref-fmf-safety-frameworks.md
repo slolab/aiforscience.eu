@@ -20,7 +20,7 @@ comments: true
 
 An issue brief describing the components of frontier AI safety frameworks. It names CBRN, offensive cyber, and automated AI R&D as high-consequence domains.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md): CBRN, offensive cyber, and automated AI R&D named as the parallel high-consequence domains.
 

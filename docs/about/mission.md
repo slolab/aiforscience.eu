@@ -11,7 +11,7 @@ Agentic AI is most valuable in science when it links data, tools, and models acr
 
 ## Mission
 
-Maintain the shared, citable, current record of best practices for applying agentic AI to science.
+Maintain shared, citable, current best practices for applying agentic AI to science.
 Guidance written as static reports is outdated before it is published; these practices are revised at the pace of the field, versioned for citation, and open to challenge.
 They aggregate what task forces and institutions learn, so organisations build on each other's experience instead of writing siloed reports and guidelines.
 
@@ -60,7 +60,7 @@ Two groups shape adoption.
 **Pioneers** adopt early and learn by doing; they exist in every audience but concentrate among practitioners.
 The best support for them is to remove obstacles and observe.
 Pioneers contribute to the practices or ignore them (either is fine).
-Learning from pioneers is one of the central aims of this record.
+Learning from pioneers is one of the central aims of this site.
 
 **Settlers** are far more numerous.
 They come after the pioneers and build things meant to last, so they need reliable, current guidance.

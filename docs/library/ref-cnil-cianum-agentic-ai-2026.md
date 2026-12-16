@@ -26,7 +26,7 @@ Legal: traceability so that "Pour chaque tâche exécutée, l'utilisateur devrai
 Technical: detection and filtering of unintended use, applied at every model call, including calls made by orchestrating or specialised agents after the user's first request (pp. 13-14); memory compartmentalised per agent and per processing, and deployment in an isolated environment (sandboxing) so that "Le risque d'exfiltration de données se limiterait alors au périmètre de données susceptibles d'être traitées par l'IA agentique" (p. 14); classification of the possible actions on each connected service by risk level ("accès à des données, modification et suppression de donnés, envoi de données hors système et typologie de données traitées"), with human validation before critical actions and a kill switch to stop a running process (pp. 14-15); independent evaluation of agents' data protection and security (p. 15).
 It notes that providers may reuse user data to train models, concentrating data with few actors (p. 16), and that EDPB and Commission guidelines on the interplay of the GDPR and the AI Act are expected by the end of 2026 (p. 12).
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md) (bp4-a1, bp4-a3, bp4-a6): sandboxing and filtering as limits in the system; actions classified by risk per connected service with a stop control; per-task traceability of data, agents, and services.
 - Grounds [BP09](../best-practices/09-human-in-the-loop.md) (bp9-a1): human validation required for actions whose consequences are judged critical, with the user choosing which actions need it.

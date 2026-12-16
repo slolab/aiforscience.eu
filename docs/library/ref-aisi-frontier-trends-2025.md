@@ -20,7 +20,7 @@ comments: true
 
 The first frontier AI trends report from the UK AI Security Institute. It measures cyber-offense capability rising toward expert level.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md): the cyber instance, with measured cyber-offense capability rising toward expert level.
 

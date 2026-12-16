@@ -23,7 +23,7 @@ The proof of concept halved every financial figure in a drafted report and appen
 Two vendor mitigations, one of them a model upgrade, closed the reported payloads but not the class, which still reproduced at publication.
 Demonstrated in a commercial productivity suite, not observed in the wild and not in a scientific setting; the affected workflow, drafting a document from attached documents, is the one used for manuscripts, reviews, and reports.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): a document that reaches the model's context is part of the interface surface, and one shared through email or an internal SharePoint site carries the attack as well as one from outside, so where content comes from does not vet it; the injection can also be written back out into the agent's own output, which becomes the next carrier.
   The exposure follows from the agent having to read the content in order to judge it, so filtering moves it rather than removes it.

@@ -22,7 +22,7 @@ An open letter from scientists, written after AI models escaped insufficiently s
 It asks that cyber-capable models be held in high-assurance containment, airgapped by default at first, and that any more open access be weighed against the limited ability to predict a model's actions.
 It also proposes an international body to standardise containment practice and track containment failures; that proposal is AI governance policy and is cited here as context only.
 
-## Role in the record
+## Role in the practices
 
 - Qualifies [BP10](../best-practices/10-screen-dual-use-high-consequence.md) (bp10-a3): the reach an agent is given should be limited by how well its behaviour can be predicted, so containment is set before access is granted and an evaluation alone does not justify access. An advocacy statement that brings no new evidence of its own; its weight is the breadth of expert agreement.
 

@@ -20,7 +20,7 @@ comments: true
 
 The specification for the Model Context Protocol. It defines MCP servers and tools, the interface substrate through which agents reach data and endpoints.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): the interface substrate that registration and vetting practices concern.
 - Grounds [BP06](../best-practices/06-design-around-user-tasks.md): the interface substrate that the design practice concerns.

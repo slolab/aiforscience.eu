@@ -21,7 +21,7 @@ comments: true
 ## Summary
 
 This report sums up a first meeting of over 100 experts convened by the European AI Office on how the EU can improve its competitiveness, sovereignty, and security in frontier AI.
-Most of the document is outside this record's scope: computing infrastructure and energy, growth capital, semiconductor leverage, talent retention, funding vehicles, and treaty-level coordination are industrial, economic, and security policy, which the [mission](../about/mission.md) cites as context but does not distill.
+Most of the document is outside the scope of the practices: computing infrastructure and energy, growth capital, semiconductor leverage, talent retention, funding vehicles, and treaty-level coordination are industrial, economic, and security policy, which the [mission](../about/mission.md) cites as context but does not distill.
 Read for what affects how science is done, the yield is narrow but real: independent evaluation and verification of AI systems, provider choice and openness, domain-specific systems as an alternative to general-purpose models, and the point that frontier capability speeds up science while raising its risks.
 Those passages are recorded below as grounding for existing practices.
 The rest is noted as context and taken no further.
@@ -59,8 +59,8 @@ Audiences: practitioners, providers, governance.
 | 3 | [BP04](../best-practices/04-govern-autonomy-and-accountability.md) | (framing) |
 | 4 | [BP01](../best-practices/01-match-method-to-task.md) | (demand and substitution caveat) |
 
-The report's competitiveness and sovereignty framing is in tension with the neutral coalition voice of this record.
-The record cites the evaluation and choice threads and does not adopt the strategic-autonomy frame.
+The report's competitiveness and sovereignty framing is in tension with the neutral coalition voice of this site.
+The practices cite the evaluation and choice threads and do not adopt the strategic-autonomy frame.
 
 ## Proposed changes to practices
 
@@ -70,7 +70,7 @@ The record cites the evaluation and choice threads and does not adopt the strate
 
 ## Cautions and gaps
 
-- Largely out of scope for this record.
+- Largely out of scope for the practices.
   The bulk of the document is industrial, economic and security policy, recorded here as context so the question of its relevance is closed rather than reopened by the next reader.
 - Aggregated expert views under the Chatham House Rule, explicitly not the Commission's official position.
   The grounding it provides strengthens evidence; it is not an endorsement and does not change any practice's status.

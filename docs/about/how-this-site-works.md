@@ -1,8 +1,8 @@
 ---
-title: How the record works
+title: How this site works
 ---
 
-# How the record works
+# How this site works
 
 This site and the repository it is built from are a running document with a permanent DOI.
 It is revised as the field develops, discussed in regular meetings, and versioned for citation.
@@ -17,7 +17,7 @@ Practices link back to [library](../library/index.md) entries, which quote the s
 
 ## How practices are gated
 
-The record keeps a small number of high-impact practices.
+The site keeps a small number of high-impact practices.
 A new one gets its own page only if it passes all of these:
 
 1. **Scope.** It changes how science is planned, performed, evaluated, communicated, or governed (the [mission](mission.md) test).

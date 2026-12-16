@@ -20,7 +20,7 @@ comments: true
 
 A standardised taxonomy of contributor roles for research outputs. It lets each contribution be recorded against named roles at the byline.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md): machine-readable, byline-level contribution attribution (separating human and agent contributions).
 

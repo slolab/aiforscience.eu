@@ -24,9 +24,9 @@ Under Article 48 GDPR a foreign order can be recognised only "if based on an int
 Absent such an agreement, disclosure would need a legal basis under Article 6 and a derogation under Article 49, and the assessment finds those available only in narrow cases (annex, pp. 3-6).
 Providers under US jurisdiction that hold data of EU data subjects therefore face a conflict of laws.
 
-## Role in the record
+## Role in the practices
 
-- Context for the [BP11](../best-practices/11-decide-where-research-data-may-go.md) governance tab: where an agent's model provider is under US jurisdiction, storage location in the EU does not remove the provider's exposure to US legal process. The record cites this as a constraint on provider choice for personal and confidential research data. The wider debate about digital sovereignty is outside the record's scope, and the record takes no position on it.
+- Context for the [BP11](../best-practices/11-decide-where-research-data-may-go.md) governance tab: where an agent's model provider is under US jurisdiction, storage location in the EU does not remove the provider's exposure to US legal process. The practices cite this as a constraint on provider choice for personal and confidential research data. The wider debate about digital sovereignty is outside the scope of the practices, and they take no position on it.
 - Limits: the assessment predates the EU-US Data Privacy Framework (2023) and the General Court's Latombe judgment upholding it (Case T-553/23, 3 September 2025, under appeal as C-703/25 P). Those instruments concern commercial transfers, not law-enforcement access, so the Article 48 analysis stands; the editor should check for later EDPB statements.
 
 Atom-level for/against detail and quotes are in the provenance data (`assets/provenance.yml`), keyed by practice atom.

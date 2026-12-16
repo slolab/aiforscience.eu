@@ -21,7 +21,7 @@ comments: true
 An empirical comparison on text classification.
 Smaller models fine-tuned on task data consistently and significantly beat larger frontier models prompted zero-shot, at lower cost.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP01](../best-practices/01-match-method-to-task.md): a specialized, smaller model can be more accurate than a general frontier LLM on a well-defined task, so the frontier model is not the default.
 

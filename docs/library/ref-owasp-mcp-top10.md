@@ -20,7 +20,7 @@ comments: true
 
 A ranked list of security risks specific to the Model Context Protocol. It is maintained by the OWASP community.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): MCP03 Tool Poisoning as a schema/supply-chain compromise of agent interfaces.
 

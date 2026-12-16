@@ -20,7 +20,7 @@ comments: true
 
 A registry that catalogues life-science software tools and data resources through shared, standardised metadata. It keeps many heterogeneous tools discoverable in one place.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP02](../best-practices/02-default-to-agent-accessibility.md): a light generic registry keeping many tools discoverable through shared metadata (life-science instance).
 

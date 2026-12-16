@@ -28,9 +28,9 @@ Controller and processor secure the processing with measures appropriate to the 
 Transfers to third countries need an adequacy decision, appropriate safeguards such as standard contractual clauses, or a derogation (Articles 44 to 49); a foreign court order or administrative decision is enforceable only if based on an international agreement (Article 48).
 Processing for scientific research is subject to safeguards (Article 89).
 
-## Role in the record
+## Role in the practices
 
-- Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md) (bp4-a1): Article 25 requires the protection to be built into the system and its defaults. That is the record's position that an agent's limits belong in the system rather than in written policy alone.
+- Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md) (bp4-a1): Article 25 requires the protection to be built into the system and its defaults. That is the position of the practices: an agent's limits belong in the system rather than in written policy alone.
 - Grounds [BP11](../best-practices/11-decide-where-research-data-may-go.md) (bp11-a3): Article 6 (lawful basis), Article 28 (processor contract), Article 32 (security), Articles 44 to 49 (transfer basis), and Article 48 (foreign orders) are the provisions that apply as soon as personal data is sent to a service, also when the service does not train on it.
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md) (bp10-a5): consent is revocable and erasure is a right, so personal data held under withdrawable consent cannot be authorised for an irreversible use such as third-party model training or a perpetual licence.
 

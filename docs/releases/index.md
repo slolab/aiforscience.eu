@@ -4,7 +4,7 @@ title: Releases
 
 # Releases
 
-The live site always shows the current state of the record.
+The live site always shows the current state of the practices.
 For citation, dated snapshots are cut monthly as git tags and [GitHub releases](https://github.com/slolab/aiforscience.eu/releases).
 Each release receives a DOI via Zenodo.
 
@@ -55,10 +55,10 @@ DOI: [10.5281/zenodo.21709876](https://doi.org/10.5281/zenodo.21709876) · [GitH
 
 ## How to cite
 
-Cite the record by release, not by URL alone:
+Cite the practices by release, not by URL alone:
 
 > AI for Science contributors. *Best Practices for Agentic AI in Science*, release 2026.10. https://aiforscience.eu, DOI: 10.5281/zenodo.23891345.
 
 Each release has its own version DOI.
 The concept DOI [10.5281/zenodo.21709875](https://doi.org/10.5281/zenodo.21709875) is stable across all releases and resolves to the latest snapshot.
-Cite the version DOI for a fixed state, the concept DOI for the record as a whole.
+Cite the version DOI for a fixed state, the concept DOI for the practices as a whole.

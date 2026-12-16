@@ -21,7 +21,7 @@ comments: true
 A study of self-preference in language models used as evaluators: an evaluator scores its own outputs higher than others' while human annotators consider them of equal quality.
 Models such as GPT-4 and Llama 2 distinguish their own text from other models' and from humans' with non-trivial accuracy, and that self-recognition correlates linearly with the strength of the self-preference bias.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP08](../best-practices/08-evaluate-tools-before-trust.md): a judge model from the same family as the system under test is not independent evidence. The bias is measured, and it grows with the judge's ability to recognise its own kind of output.
 

@@ -780,7 +780,7 @@ body {
   text-underline-offset: 0.18em;
 }
 
-/* The hero card: two tabs, asynchronous and live routes into the record.
+/* The hero card: two tabs, asynchronous and live routes into the practices.
    Tab state is two visually-hidden radios; no JavaScript. */
 
 .afs-hero-card {

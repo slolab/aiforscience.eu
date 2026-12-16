@@ -23,7 +23,7 @@ comments: true
 The Opinion is the joint position of the EU data protection authorities on how the GDPR applies to AI models trained on personal data.
 It answers four questions: when a model can be treated as anonymous, how legitimate interest can serve as the legal basis in development and in deployment, and what an unlawful development phase means for later use of the model, including use by a different organisation.
 It is addressed to supervisory authorities and is legal analysis, not evidence about harm.
-Three findings bear on this record.
+Three findings bear on the practices.
 A model trained on personal data is not anonymous by default.
 An organisation that deploys someone else's model has to check that the model was developed lawfully, and may not rely on the developer's own declaration.
 The remedies for unlawful training reach the model itself.
@@ -34,7 +34,7 @@ The rest (web scraping for training data, the developer's balancing test) is dev
 **1. A model trained on personal data is not anonymous by default.**
 The document: "the EDPB considers that AI models trained on personal data cannot, in all cases, be considered anonymous. Instead, the determination of whether an AI model is anonymous should be assessed, based on specific criteria, on a case-by-case basis" (para 34, p. 14).
 For anonymity, "both (i) the likelihood of direct (including probabilistic) extraction of personal data regarding individuals whose personal data were used to train the model; as well as (ii) the likelihood of obtaining, intentionally or not, such personal data from queries, should be insignificant for any data subject" (para 43, p. 16).
-Relevance: data sent for training can persist in the model as personal data; this is the premise behind the record's line that model training cannot be undone ([BP10](../best-practices/10-screen-dual-use-high-consequence.md), bp10-a5).
+Relevance: data sent for training can persist in the model as personal data; this is the premise behind the line in the practices that model training cannot be undone ([BP10](../best-practices/10-screen-dual-use-high-consequence.md), bp10-a5).
 Audiences: providers, governance, practitioners.
 
 **2. An assertion of anonymity is not enough; the claim has to be demonstrated.**
@@ -61,7 +61,7 @@ Audiences: governance, providers.
 
 **6. Remedies for unlawful training reach the model.**
 The document: corrective measures "may include, for instance, issuing a fine, imposing a temporary limitation on the processing, erasing part of the dataset that was processed unlawfully or, where this is not possible, depending on the facts at hand, having regard to the proportionality of the measure, ordering the erasure of the whole dataset used to develop the AI model and/or the AI model itself" (para 114, p. 32).
-Relevance: once data has trained a model, the ways back are retraining or deleting the model; this is what the record means by an irreversible data commitment ([BP10](../best-practices/10-screen-dual-use-high-consequence.md), bp10-a5).
+Relevance: once data has trained a model, the ways back are retraining or deleting the model; this is what the practices mean by an irreversible data commitment ([BP10](../best-practices/10-screen-dual-use-high-consequence.md), bp10-a5).
 Audiences: providers, governance.
 
 **7. Mitigating measures in deployment are technical measures in the system.**
@@ -101,4 +101,4 @@ It concerns AI models, not agents; nothing in it addresses an agent that reads l
 Its anonymity analysis concerns models trained on personal data; most scientific use of external models is deployment, where hooks 3, 4, and 7 apply.
 It is legal analysis and contains no evidence about how often the risks it describes are realised.
 Later EDPB work may supersede parts of it: Guidelines 03/2026 on web scraping in the context of generative AI (July 2026) and guidelines on the interplay between the GDPR and the AI Act expected by the end of 2026, as noted in the [CNIL and CIANum note](ref-cnil-cianum-agentic-ai-2026.md).
-The developer-facing analysis of web scraping and the legitimate-interest balancing test is out of scope for this record and is not distilled.
+The developer-facing analysis of web scraping and the legitimate-interest balancing test is out of scope for the practices and is not distilled.

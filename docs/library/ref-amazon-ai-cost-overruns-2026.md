@@ -34,7 +34,7 @@ It is out-of-domain corporate reporting, cited as external context.
 What transfers to publicly funded research and its compute budgets is the failure structure, not the setting.
 The sourcing is secondary: the account comes from an internal meeting rather than a public disclosure, and Amazon has confirmed it only in general terms, so the individual figures are reported rather than verified.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP01](../best-practices/01-match-method-to-task.md): a costed case of a frontier model applied to bulk record matching, where the cost of the method choice stayed invisible for five months. Also a documented instance of token spend used as a usage target, which produced spend rather than work.
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): a budget is a plan, not a guardrail. The limit existed on paper and nothing in the system enforced it, which is the same gap as a written rule an agent can be talked past.

@@ -21,7 +21,7 @@ comments: true
 Vendor engineering guidance on when and how to build agentic systems.
 It distinguishes workflows (predefined paths) from agents (model-driven control) and advises starting with the simplest approach that works.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP01](../best-practices/01-match-method-to-task.md): find the simplest solution and add agentic complexity only when the task needs flexible, model-driven decisions at scale; agents trade latency and cost for task performance, and a single optimised call is often enough.
 

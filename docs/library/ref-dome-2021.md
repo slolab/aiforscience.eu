@@ -20,7 +20,7 @@ comments: true
 
 A community set of reporting recommendations, from the ELIXIR Machine Learning Focus Group, for supervised machine learning in biology. It covers four areas, Data, Optimization, Model, and Evaluation, and states what to report so a model's validation can be judged, including the independence of training and test data.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP08](../best-practices/08-evaluate-tools-before-trust.md): reporting standards for ML validation in biology, including guards against data leakage between training and test sets.
 - Grounds [BP05](../best-practices/05-documentation-and-data-for-agents.md): structured reporting of the data and model so a resource is reusable.

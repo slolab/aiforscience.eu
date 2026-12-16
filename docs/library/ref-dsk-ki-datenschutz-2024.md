@@ -27,11 +27,11 @@ Employers provide work accounts and devices so that staff do not have to use pri
 The Article 9 prohibition on special-category data applies to input, processing, and output alike (§3.2, para 62).
 A companion guidance on technical and organisational measures for developing and operating AI systems followed in June 2025.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md) (bp10-a5): a regulator's preference for applications that do not train on inputs, stated as a selection criterion.
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md) (bp4-a1): the training and history settings are fixed in the account at setup, not left to each user's discretion.
 - Grounds [BP11](../best-practices/11-decide-where-research-data-may-go.md) (bp11-a2, bp11-a3): work accounts, a processor agreement, and a closed system are the three elements bp11-a3 and the BP11 governance tab ask institutions to supply.
-- Limits: German-language guidance addressed to controllers under German and EU law; the translations here are the record's own. It concerns chatbots used by people, not agents.
+- Limits: German-language guidance addressed to controllers under German and EU law; the translations here are the site's own. It concerns chatbots used by people, not agents.
 
 Atom-level for/against detail and quotes are in the provenance data (`assets/provenance.yml`), keyed by practice atom.

@@ -9,7 +9,7 @@
       sentences, no em-dash asides, no filler).
 - [ ] Practice pages keep the uniform section structure; `sources` lists any
       new citation; `last_reviewed` moves only if an editor went through the
-      whole page (see How the record works).
+      whole page (see How this site works).
 - [ ] If a practice's status or endorsements changed: a second editor has
       reviewed.
 - [ ] If a document was distilled: the raw file is removed from

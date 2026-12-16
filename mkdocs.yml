@@ -1,7 +1,7 @@
 site_name: AI for Science
 site_url: https://aiforscience.eu
 site_description: >-
-  A living record of best practices for applying agentic AI to science.
+  Living best practices for applying agentic AI to science.
 repo_url: https://github.com/slolab/aiforscience.eu
 repo_name: slolab/aiforscience.eu
 edit_uri: edit/main/docs/
@@ -42,9 +42,12 @@ plugins:
   - tags
   # Old paths kept alive so links published before a rename keep working.
   # The page at /for-decision-makers/ moved to /short-version/ in 2026-08.
+  # The page at /about/how-the-record-works/ moved to /about/how-this-site-works/
+  # in 2026-12.
   - redirects:
       redirect_maps:
         for-decision-makers/index.md: short-version/index.md
+        about/how-the-record-works.md: about/how-this-site-works.md
   # Material links Roboto from fonts.googleapis.com by default, so every page
   # view sends the visitor's IP to Google. This serves the stylesheet and the
   # woff2 files from this domain instead.
@@ -135,7 +138,7 @@ nav:
       - Tags: tags.md
   - About:
       - Mission: about/mission.md
-      - How the record works: about/how-the-record-works.md
+      - How this site works: about/how-this-site-works.md
       - Partners: about/partners.md
       - Governance: about/governance.md
       - Events: about/events.md

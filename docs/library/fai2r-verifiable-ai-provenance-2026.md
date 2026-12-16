@@ -35,7 +35,7 @@ Audiences: practitioners, providers.
 
 **2. Reference existence is separated from evidential support.**
 The document: distinguishes a reference that is machine-checkable to exist from a reference whose content actually supports the claim, which requires judgement (§II, "Background and Related Work"; §IV, Table I).
-Relevance: names a specific failure mode this record already documents (fabricated or non-supporting citations), and proposes a structural fix rather than a caution alone.
+Relevance: names a specific failure mode the practices already document (fabricated or non-supporting citations), and proposes a structural fix rather than a caution alone.
 Audiences: practitioners, providers.
 
 **3. The highest verification rung an AI may grant itself is bounded; only a human can grant the top rungs.**

@@ -12,7 +12,7 @@ AI Agents increasingly do work that previously required human experts.
 Our fundamental challenge is to decide which tasks they should handle and how.
 Suitable tasks need to be sufficiently low-risk and contained that the AI system cannot cause lasting damage.
 Judgment, provenance, and accountability needs to stay with people.
-This page distills the [record](../best-practices/01-match-method-to-task.md) to facilitate decision-making: what to enable, what to resource, what to require.
+This page distills the [practices](../best-practices/01-match-method-to-task.md) to facilitate decision-making: what to enable, what to resource, what to require.
 Each point links to the practice it comes from.
 
 <div class="afs-ai-strip" markdown="0" data-afs-ai-cta>
@@ -24,7 +24,7 @@ Each point links to the practice it comes from.
       <button class="afs-ai-strip__btn" type="button" data-afs-ai-copy>Copy as Markdown</button>
     </div>
   </div>
-  <p class="afs-ai-strip__note">Answers from the record's <a href="../llms-full.txt">own text</a>, citing each practice. No account, no install.</p>
+  <p class="afs-ai-strip__note">Answers from the site's <a href="../llms-full.txt">own text</a>, citing each practice. No account, no install.</p>
 </div>
 
 ## The decisions, in order of impact

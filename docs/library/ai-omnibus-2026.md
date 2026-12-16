@@ -24,7 +24,7 @@ comments: true
 The AI Omnibus is a targeted simplification package that amends the EU AI Act (Regulation (EU) 2024/1689).
 Most of it is administrative and regulatory: postponed compliance timelines for high-risk systems, simplified documentation and registration for smaller providers, an EU-level regulatory sandbox, expanded AI Office oversight of general-purpose models and large platforms, and new prohibitions on AI-generated non-consensual intimate imagery and child sexual abuse material.
 Little of the document speaks to scientific practice directly, and it adds no research or R&D exemption.
-The provisions that bear on the record are narrow: the softening of the AI literacy obligation, a new legal basis for processing special-category data to detect and correct bias, the narrowing and delay of high-risk classification, and the framing that a provider is responsible for a "reasonably foreseeable and reproducible" prohibited output unless it has built adequate technical safeguards.
+The provisions that bear on the practices are narrow: the softening of the AI literacy obligation, a new legal basis for processing special-category data to detect and correct bias, the narrowing and delay of high-risk classification, and the framing that a provider is responsible for a "reasonably foreseeable and reproducible" prohibited output unless it has built adequate technical safeguards.
 It updates the grounding the AI Act already provides for BP03, BP04, and BP09 (see [ref-eu-ai-act](ref-eu-ai-act.md)); it does not justify a new practice.
 
 ## Hooks, with citations
@@ -71,7 +71,7 @@ Audiences: providers.
 | 6 | context for providers | |
 
 Hook 1 is a tension, not a contradiction: the Act still expects AI literacy, but the legal obligation is now to support rather than ensure it.
-The record's position (that practitioners and institutions should build the skills to use agentic AI well) is unchanged; the regulatory floor beneath it has moved.
+The position of the practices (that practitioners and institutions should build the skills to use agentic AI well) is unchanged; the regulatory floor beneath it has moved.
 
 ## Proposed changes to practices
 
@@ -85,7 +85,7 @@ Note edits applied on 2026-07-27; a new practice was not warranted.
 
 ## Cautions and gaps
 
-Most of the Omnibus is out of scope for this record.
+Most of the Omnibus is out of scope for the practices.
 The prohibitions on non-consensual intimate imagery and CSAM, the DSA platform oversight, the machinery reclassification, and the cybersecurity interplay with the Cyber Resilience Act are general AI regulation, cited here only as context.
 The document adds no dedicated research or R&D exemption; the only research-adjacent openings are the bias-detection basis (Art 4a) and a red-teaming allowance for compliance testing under the new prohibitions (Recital 13).
 Applicability is narrow: most scientific use of agentic AI is not "high-risk" under the Act, so the postponed timelines and conformity-assessment changes bear mainly on providers of regulated systems such as medical AI.

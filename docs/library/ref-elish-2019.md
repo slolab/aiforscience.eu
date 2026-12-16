@@ -20,7 +20,7 @@ comments: true
 
 An analysis of how responsibility falls on human operators in automated systems. The nominal human-in-the-loop can absorb blame for a system they cannot realistically control.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP09](../best-practices/09-human-in-the-loop.md): a qualification on stated human-in-the-loop, showing the human can become a blame sink rather than an effective control.
 

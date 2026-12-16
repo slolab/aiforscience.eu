@@ -1,6 +1,6 @@
 # aiforscience.eu
 
-Source for the AI for Science website: a living record of best practices for
+Source for the AI for Science website: living best practices for
 applying agentic AI to science. MkDocs Material, deployed to GitHub Pages.
 
 ## Commands
@@ -94,7 +94,7 @@ admonition in the body.
 Audiences (defined in docs/about/mission.md): **practitioners** (scientists
 using agentic AI), **providers** (builders/operators of scientific services
 and resources), **governance** (scientific management and leadership).
-Pioneers/settlers is an operating principle for how the record is made, not
+Pioneers/settlers is an operating principle for how the practices are made, not
 a taxonomy; never use it in tags or views.
 
 Scope test for all content, including distillations: "Would adopting this
@@ -128,7 +128,7 @@ durable artifact. `sources/inbox/` is a transient staging area only.
 **Reference works** (`docs/library/ref-<slug>.md`). One file per standard,
 paper, report, or guidance cited as point support. Bibliographic record only:
 citation, type, stable link, a one-line "What it is", and a practice-level "Role
-in the record". Follow .claude/skills/distill/reference-template.md. The
+in the practices". Follow .claude/skills/distill/reference-template.md. The
 `ref_id` in the frontmatter is the join key. Both tiers are hidden from the nav
 by the `not_in_nav: /library/*-*.md` rule and reached from the practices, the
 library index, and the provenance data.

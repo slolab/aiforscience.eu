@@ -23,7 +23,7 @@ comments: true
 An enterprise-adoption report from MIT's Project NANDA, based on 300+ public AI initiatives, 52 organisation interviews, and 153 senior-leader surveys collected January to June 2025.
 Its headline finding is that despite $30 to 40 billion in enterprise GenAI investment, 95% of organisations see no measurable return, a gap the authors call the "GenAI Divide".
 The report locates the cause not in model quality, regulation, or talent but in a "learning gap": most deployed systems do not retain feedback, adapt to context, or improve over time.
-The document is about business P&L, not science, so most of its content (sales-and-marketing ROI, BPO displacement, workforce impact) is out of scope for this record.
+The document is about business P&L, not science, so most of its content (sales-and-marketing ROI, BPO displacement, workforce impact) is out of scope for the practices.
 Its transferable mechanisms are in scope: tool choice by task, evaluation on task outcomes rather than benchmarks, workflow fit over generic wrappers, memory and adaptation as the deciding capability, and the observation that unsanctioned personal-tool use often outperforms governed deployments.
 
 ## Hooks, with citations
@@ -70,7 +70,7 @@ Audiences: governance, practitioners.
 
 **9. The report positions agent memory and interoperability protocols (MCP, A2A, NANDA) as the fix.**
 The document: "Agentic AI, the class of systems that embeds persistent memory and iterative learning by design, directly addresses the learning gap"; infrastructure is "emerging through frameworks like Model Context Protocol (MCP), Agent-to-Agent (A2A), and NANDA, which enable agent interoperability" (§4.3, pg. 13-14; §5.3, pg. 18; §6.5, pg. 22).
-Relevance: same protocol substrate the record treats under agent-accessibility and trusted interfaces ([BP-02](../best-practices/02-default-to-agent-accessibility.md), [BP-03](../best-practices/03-register-and-vet-interfaces.md)); note the authors' stake in NANDA (see cautions).
+Relevance: same protocol substrate the practices treat under agent-accessibility and trusted interfaces ([BP-02](../best-practices/02-default-to-agent-accessibility.md), [BP-03](../best-practices/03-register-and-vet-interfaces.md)); note the authors' stake in NANDA (see cautions).
 Audiences: providers, practitioners.
 
 ## Mapping to practices

@@ -20,7 +20,7 @@ comments: true
 
 A security notification describing tool poisoning attacks against the Model Context Protocol. It documents how a tool description can carry hidden instructions.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): a poisoned tool description hides instructions from the user; the rug-pull variant mutates a tool after approval.
 

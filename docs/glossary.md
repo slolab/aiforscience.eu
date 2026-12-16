@@ -5,7 +5,7 @@ title: Glossary
 # Glossary
 
 The basic terms, as this site uses them.
-The list grows with the record.
+The list grows with the practices.
 If a term is missing or unclear, [open an issue](https://github.com/slolab/aiforscience.eu/issues/new/choose).
 
 <div class="afs-glossary" markdown>
@@ -18,9 +18,9 @@ Agent { #agent }
 Agentic AI { #agentic-ai }
 :   The use of agents for real work.
     In science: literature triage, data analysis, coding, drafting.
-    The subject of this record.
+    The subject of these practices.
     Distinct from AI used as a scientific instrument (a predictor, a generative model, a classifier), which has its own established norms.
-    The record treats an agent or model as a method chosen for a task rather than a default, and cites those norms rather than restating them (see [Match the method to the task](best-practices/01-match-method-to-task.md)).
+    The practices treat an agent or model as a method chosen for a task rather than a default, and cite those norms rather than restating them (see [Match the method to the task](best-practices/01-match-method-to-task.md)).
 
 Best practice { #best-practice }
 :   A numbered, versioned statement of what works, written as an imperative.
@@ -63,7 +63,7 @@ Interface { #interface }
 :   A component added to an agent's [harness](#harness) so it can reach a tool, data source, or action outside the model, for example an [MCP](#mcp) server, a skill, or a plugin.
     An interface runs code, supplies instructions the model follows, or both, and acts for the user, so it is where much of the risk enters, which is why interfaces are registered and vetted (see [Register, vet, and manage agent interfaces](best-practices/03-register-and-vet-interfaces.md)).
 
-Living record { #living-record }
+Living best practices { #living-best-practices }
 :   This site.
     The live version is always current.
     Monthly dated releases, each with a DOI, exist for citation.
@@ -77,7 +77,7 @@ Machine-actionable { #machine-actionable }
 MCP (Model Context Protocol) { #mcp }
 :   An open standard for connecting an agent to external tools, data, and actions.
     An MCP server is a common kind of [interface](#interface): it exposes a set of tools an agent can call.
-    Used throughout this record as the running example of an agent interface, alongside skills and plugins.
+    Used throughout the practices as the running example of an agent interface, alongside skills and plugins.
 
 Pioneer { #pioneer }
 :   An early adopter who learns by doing.

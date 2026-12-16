@@ -20,7 +20,7 @@ comments: true
 
 Editorial positions on the use of AI tools in scholarly writing. They hold that AI tools cannot be listed as authors, that their use must be disclosed, and that named human authors remain accountable.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md): AI cannot be an author; AI use must be disclosed; humans remain accountable (settled editorial consensus).
 

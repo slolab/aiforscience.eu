@@ -20,7 +20,7 @@ comments: true
 
 Crossref acquired the Retraction Watch database and made it openly available. Retraction records are distributed as open, machine-readable metadata.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md): open, machine-readable retraction data that makes propagation feasible.
 

@@ -29,9 +29,9 @@ The Commission's reading of Article 50 is distilled at [Commission Guidelines on
 Two scope exclusions matter for science.
 Article 2(6) excludes AI systems and models, including their outputs, developed and put into service for the sole purpose of scientific research and development.
 Article 2(8) excludes research, testing, and development before a system is placed on the market or put into service, but not testing in real-world conditions.
-Most scientific use of agents therefore falls outside the Act, and the record's practices are not compliance requirements.
+Most scientific use of agents therefore falls outside the Act, and the practices are not compliance requirements.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): Article 25 (a substantial modification can turn a deployer into a provider; framed for high-risk systems, threshold not yet fully defined).
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): Articles 14 and 26 (human oversight; deployer duties).

@@ -20,7 +20,7 @@ comments: true
 
 A checklist authors complete for NeurIPS submissions. It covers reproducibility and evaluation reporting for machine-learning research.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP08](../best-practices/08-evaluate-tools-before-trust.md): reproducibility and evaluation reporting practice.
 

@@ -20,7 +20,7 @@ comments: true
 
 A paper on measures that make AI agent activity visible. It examines agent identifiers, real-time monitoring, and activity logging.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): agent identifiers, real-time monitoring, and activity logging as the substrate of accountability.
 

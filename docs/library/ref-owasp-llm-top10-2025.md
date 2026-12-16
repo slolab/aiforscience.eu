@@ -20,7 +20,7 @@ comments: true
 
 A ranked list of the top security risks for applications built on large language models. It is maintained by the OWASP community.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): prompt injection (LLM01) is the top-ranked risk; the documented risk that vetting guards against.
 

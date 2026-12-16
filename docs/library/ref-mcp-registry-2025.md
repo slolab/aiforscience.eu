@@ -20,7 +20,7 @@ comments: true
 
 A preview of the official registry for Model Context Protocol servers. It lists server entries submitted by their maintainers.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP03](../best-practices/03-register-and-vet-interfaces.md): evidence that the official registry lists self-reported data and runs no security review, so listing and vetting must be kept distinct.
 

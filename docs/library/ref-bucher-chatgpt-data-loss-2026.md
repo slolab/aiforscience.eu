@@ -26,7 +26,7 @@ He compares the loss to "losing the laboratory notebooks behind published resear
 OpenAI, asked by Nature, agreed with his account and stated that deleted content "cannot be recovered via the user interface, application programming interfaces (APIs), or support", and: "For data protection, we always recommend users maintain personal backups for professional work."
 His own conclusion: export important conversations regularly, keep systematic offline backups, and do not change data settings without knowing the consequences.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md) (bp7-a1): the process record behind published work (prompts, iterations, drafts) existed only in the provider's chat history, and once it was gone the path from the results back to how they were made could not be reconstructed.
 - Recorded in the [Failures log](../best-practices/failures.md).

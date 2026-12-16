@@ -25,7 +25,7 @@ The going-forward obligation ended on 26 September 2025.
 OpenAI then stated that it was no longer required to retain new data "or any conversations originating from the European Economic Area, Switzerland, or the United Kingdom", while a limited set of April to September 2025 data stayed under legal hold.
 In January 2026 the district judge affirmed orders requiring production of a sample of 20 million de-identified consumer logs to the plaintiffs.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md) (bp4-a1): a written deletion promise was overridden by a court order for four months; only the tiers with retention excluded in the system (zero-data-retention endpoints) were unaffected.
 - Context for [BP10](../best-practices/10-screen-dual-use-high-consequence.md) (bp10-a5) and grounds [BP11](../best-practices/11-decide-where-research-data-may-go.md) (bp11-a2): the account tier decided what "delete" meant, and a provider under US jurisdiction can be compelled to keep data that EU law says must be erased.

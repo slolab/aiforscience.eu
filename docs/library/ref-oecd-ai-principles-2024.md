@@ -20,7 +20,7 @@ comments: true
 
 Intergovernmental principles for trustworthy AI. They cover human agency, transparency, accountability, and traceability.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): traceability placed under the Accountability principle; human agency and oversight.
 

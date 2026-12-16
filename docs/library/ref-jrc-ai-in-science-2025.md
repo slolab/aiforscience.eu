@@ -18,9 +18,9 @@ comments: true
 
 ## What it is
 
-A report on how AI is used across scientific research. It frames AI as a tool with human accountability in science. The record cites this report for the accountability framing and does not attribute the exact "not automatable" wording to it without a located passage.
+A report on how AI is used across scientific research. It frames AI as a tool with human accountability in science. The practices cite this report for the accountability framing and do not attribute the exact "not automatable" wording to it without a located passage.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP01](../best-practices/01-match-method-to-task.md): AI framed as a tool in science, so an agent or model is a chosen instrument rather than a default.
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): AI as a tool with human accountability in science.

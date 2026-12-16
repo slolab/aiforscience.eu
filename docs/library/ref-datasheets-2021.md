@@ -20,7 +20,7 @@ comments: true
 
 A proposal to accompany every dataset with a structured record of its motivation, composition, collection, and recommended uses. The record travels with the data so downstream users can judge fitness.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP05](../best-practices/05-documentation-and-data-for-agents.md): documented dataset provenance and intended use.
 

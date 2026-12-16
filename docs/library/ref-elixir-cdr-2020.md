@@ -20,7 +20,7 @@ comments: true
 
 A defined set of life-science data resources of fundamental importance to the wider community, selected against explicit indicators of demand and quality. A top tier is funded and maintained as shared infrastructure.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP02](../best-practices/02-default-to-agent-accessibility.md): a demand-and-importance typology of data resources with a top tier funded as infrastructure (life-science instance).
 

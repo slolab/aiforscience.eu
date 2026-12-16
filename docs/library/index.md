@@ -20,7 +20,7 @@ whether it is for or against, lives in the provenance data (`assets/provenance.y
 
 ## Distilled sources
 
-| Document | Issuing body | Date | Role in the record |
+| Document | Issuing body | Date | Role in the practices |
 |---|---|---|---|
 | [ELIXIR TF Agentic AI: agenda and rolling best practice](elixir-tf-agentic-ai-2026.md) | ELIXIR Europe, AI Ecosystem Focus Group | 2026 | Main source for the provider-facing practices (BP02, BP03, BP05, BP06, BP07, BP09); also seeds BP08 (evaluation). |
 | [Agentic AI in the higher-education system](hfd-agentic-ai-hochschulsystem-2026.md) | Hochschulforum Digitalisierung / KI-Campus | May 2026 | Main source for the governance practice (BP04); grounds several others. |

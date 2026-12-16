@@ -20,7 +20,7 @@ comments: true
 
 Engineering guidance on advanced tool use for agents. It reports how the size of the tool surface affects token cost and tool-selection accuracy.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP06](../best-practices/06-design-around-user-tasks.md): a large tool surface raises token cost and lowers tool-selection accuracy.
 

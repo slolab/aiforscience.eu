@@ -20,7 +20,7 @@ comments: true
 
 An ontology for expressing provenance: which entities, activities, and agents produced a result and how. It renders provenance as machine-readable, interoperable statements.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md): machine-readable provenance.
 

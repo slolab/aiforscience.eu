@@ -26,7 +26,7 @@ comments: true
 The white paper is an industry practitioners' guide to operationalising the EU AI Act inside companies, written for heads of AI governance, compliance officers, product owners, and ML engineers.
 It proposes a three-layer "AI Act Governance Pyramid" (an orchestration layer for strategy and oversight, an integration layer that builds compliance into shared infrastructure and templates, and an execution layer where project teams apply them), then lists working-group best practices for each high-risk requirement of Articles 10 and 12 to 15, mapped to ISO/IEC standards, with open questions and trade-offs for each.
 It is written for conventional ML systems in an enterprise, with a hypothetical hospital diagnostic classifier as the running example, and does not discuss agents, scientific research, or the AI Act's research exclusion.
-For this record its value is narrow and concrete: it gives worked detail on making human oversight effective (interface defaults, warnings, rotating reviewers), on starting governance from an inventory of AI systems with assigned roles, on what an event log should capture, and on setting performance thresholds with domain experts before development.
+For the practices its value is narrow and concrete: it gives worked detail on making human oversight effective (interface defaults, warnings, rotating reviewers), on starting governance from an inventory of AI systems with assigned roles, on what an event log should capture, and on setting performance thresholds with domain experts before development.
 It grounds BP04, BP09, and BP08; it does not justify a new practice.
 
 ## Hooks, with citations

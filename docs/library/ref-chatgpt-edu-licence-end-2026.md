@@ -23,7 +23,7 @@ Politecnico di Torino: when the licence expires, the user "loses access to the E
 Washington University: "ChatGPT Edu users are currently unable to use ChatGPT's standard export feature", described as a vendor restriction; access is revoked "upon graduation, end of employment, or at the conclusion of WashU's contract with OpenAI Edu", after which "content follows a 30-day deletion schedule" and "Deleted chats are not recoverable."
 San José State: "Data export is not possible", and there is no mechanism to warn users before their account is deleted.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md) (bp7-a1): when an institution's licence or a person's eligibility ends, work kept only in the provider's workspace is lost, and the institutional tier may offer no export at all.
 - Limits: one provider and one product tier, at three universities; the pages describe policy, not a documented loss. Export options may change; each page states the position at the time of access.

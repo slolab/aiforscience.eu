@@ -20,7 +20,7 @@ comments: true
 
 A test of biosecurity screening against AI-designed sequences. The designed sequences evaded synthesis screening; patches restored detection.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP10](../best-practices/10-screen-dual-use-high-consequence.md): the life-science instance that dual-use misuse capability is real and that screening must be maintained.
 

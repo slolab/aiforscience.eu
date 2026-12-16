@@ -20,7 +20,7 @@ comments: true
 
 A legal analysis of AI agents. It addresses how accountability and control apply to agents that act on behalf of principals.
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): legal treatment of agent accountability and control.
 

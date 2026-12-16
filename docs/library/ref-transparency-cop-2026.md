@@ -23,7 +23,7 @@ Section 1 commits providers of generative systems to two layers of machine-reada
 Section 2 commits deployers to label deepfakes and published public-interest text, and to name a person or function holding editorial responsibility with published contact details.
 Adherence is voluntary and, in the code's own words, "does not constitute conclusive evidence of compliance".
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP07](../best-practices/07-provenance-and-citation.md): a concrete specification of machine-readable marking of AI-generated content, as signed and time-stamped metadata plus a watermark that is hard to separate from the content (Section 1, Sub-measures 1.1.1 and 1.1.2).
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md): a named person, role, and contact details for editorial responsibility, published where not already public (Section 2, Commitment 4).

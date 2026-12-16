@@ -21,13 +21,13 @@ body:
     id: link
     attributes:
       label: Link or DOI
-      description: A stable, public link. Confidential documents cannot be distilled into the public record.
+      description: A stable, public link. Confidential documents cannot be distilled into the public library.
     validations:
       required: true
   - type: textarea
     id: relevance
     attributes:
-      label: Why it belongs in the record
+      label: Why it belongs in the library
       description: Two or three sentences. Which practices does it touch? What does it add?
     validations:
       required: true

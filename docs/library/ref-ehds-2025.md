@@ -26,7 +26,7 @@ Downloading personal health data outside the secure processing environment is li
 Where a third party manages the environment, Article 28 GDPR and, where applicable, Chapter V apply (Recital 77).
 The secondary-use chapter applies from 26 March 2029, with some provisions earlier and later (Art 105).
 
-## Role in the record
+## Role in the practices
 
 - Grounds [BP02](../best-practices/02-default-to-agent-accessibility.md) (bp2-a4): the secure processing environment is the legal form of access governed by the resource for one class of controlled-access data. A life-science instance, cited as an example.
 - Grounds [BP04](../best-practices/04-govern-autonomy-and-accountability.md) (bp4-a6): identifiable, retained access logs as a legal requirement.
