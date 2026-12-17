@@ -65,10 +65,6 @@ out of scope, say so in the Summary and keep the entry short.
      note on another practice. Where a proposal creates or reworks a practice,
      draft the per-audience tab text (the Practitioners, Providers, Governance
      tabs shown directly under the practice statement) as part of the proposal.
-     Propose a page-level source line (frontmatter `sources:`) only when the
-     source is the only support for an atom, qualifies or contradicts one, or
-     an Example comes from it. A source that adds support to an atom other
-     sources already cover stays an edge in the provenance data.
      A proposal that adds a source to a practice page gives its `ref`,
      `locator`, and `note`. The rendered bullet shows only the library title
      and the note, so when the support sits in one article, part, or companion

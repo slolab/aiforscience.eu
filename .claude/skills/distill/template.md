@@ -45,7 +45,7 @@ Audiences: <practitioners | providers | governance, one or more>.
 ## For the editor
 
 - [ ] <A decision an editor has to take, e.g. "BP05, Reasons: add one sentence on ...">
-- [ ] <A page-level source line, only if the source is the only support for an atom, qualifies or contradicts one, or an Example comes from it. Give `ref`, `locator`, `note`.>
+- [ ] <A page-level source line, e.g. "Add this document as a source to BP05." Give `ref`, `locator`, `note`.>
 
 ## Cautions and gaps
 
