@@ -167,8 +167,12 @@ bp3-a2:  # each interface runs code or supplies instructions; a point where risk
     locator: "MCP03 tool poisoning"
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§3.6, p. 9: agent-written shared skills are switched off"
+    locator: "§3.6, p. 9: agent-written shared skills are switched off because they can carry planted text to other users"
     quote: "automatically generated shared skills could carry maliciously planted text into the sessions of other users"
+  - ref: rath-email-marine-agent-2026
+    stance: supports
+    locator: "§3.6, p. 9: agent-written skills are also switched off because they were inaccurate in internal tests"
+    quote: "we found the accumulated skills to lack the rigour and accuracy needed for a service trusted with scientific work"
 
 bp3-a3:  # publish through a channel that lists and vets
   - ref: elixir-tf-agentic-ai-2026
@@ -180,7 +184,7 @@ bp3-a3:  # publish through a channel that lists and vets
     quote: "workers from over 90% of the companies we surveyed reported regular use of personal AI tools for work tasks ... This 'shadow AI' often delivers better ROI than formal initiatives"
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§3.6, p. 9; §6.3, p. 23: skills reviewed by people in a git repository before the agent can load them"
+    locator: "§3.6, p. 9 (quote): people review the skills the agent loads; §6.3, p. 23 names the git repository in which the team reviews them"
     quote: "They are reviewed and maintained by team members"
 
 bp3-a5:  # vetting is separate; discoverable is not automatically safe
@@ -285,8 +289,8 @@ bp4-a1:  # limits belong in the system, not only in policy
     quote: "A data validation step fails if data quality thresholds (defined by governance) aren't met, blocking deployment."
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§3.4, p. 8: email checks, sandbox isolation, and sending are enforced in code"
-    quote: "The agentic part of the workflow is set by the agent instructions (Appendix B.3) and is not enforced in code."
+    locator: "§3.4, p. 8 (quote); Figure 2, p. 7: code enforces that each email is checked and that the result decides whether the agent acts, that the sandbox is isolated, and that only the plugin sends email; the verdict on an incoming request comes from an LLM"
+    quote: "The checks on incoming and outgoing email, the isolation of the sandbox and the sending of email are enforced in code (Sections 3.3, 3.7 and 3.8), because instructions to an LLM give no guarantee to follow the desired procedure"
 
 bp4-a2:  # an agent cannot be persuaded, only prevented
   - ref: openai-governing-agentic-ai-2023
@@ -304,7 +308,7 @@ bp4-a2:  # an agent cannot be persuaded, only prevented
     quote: "Notices that ask an agent to withdraw work only if the agent complies"
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§4.2, p. 15; §3.4, p. 8"
+    locator: "§4.2, p. 15: the LLM gate on incoming email and the LLM command approval are not counted as a security boundary"
     quote: "Controls in which an LLM judges, namely the gate and the command approval, lower the rate of misuse but are no security boundary and give no guarantee against prompt injection"
 
 bp4-a3:  # limits in permission scopes, autonomy limits, shutdown paths
@@ -339,8 +343,16 @@ bp4-a3:  # limits in permission scopes, autonomy limits, shutdown paths
     quote: "which was meant to test a local copy of hex.pm and ran against the real one."
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§3.8, p. 10 (quote); §3.7, p. 9; Table 3, p. 16 and §6.1, p. 22: no cap on LLM spend is listed, and a day without credit went unnoticed"
+    locator: "§3.8, p. 10 (quote); §3.7, p. 9: the agent cannot send email itself and has no access to the mailbox or the LLM keys"
     quote: "Email is sent only by the email plugin of the agent harness, and the agent has no access to the service mailbox."
+  - ref: rath-email-marine-agent-2026
+    stance: supports
+    locator: "Table 3, p. 16, row 'Running up LLM costs': all users draw on one LLM credit, and no cap on spend per user or session is among the listed controls"
+    quote: "A request or planted text can keep the agent busy and use up the credit, which stops the service for all users until the credit is topped up"
+  - ref: rath-email-marine-agent-2026
+    stance: supports
+    locator: "§5.4, p. 20 (quote); §6.1, p. 22: the credit ran out and the health checks, which bypass the LLM, stayed green"
+    quote: "the account behind the LLM proxy ran out of credit for approximately one day without the team noticing"
 
 bp4-a4:  # regardless of implemented safeguards, something can always go wrong
   - ref: fda-genai-medical-devices-2026
@@ -519,7 +531,7 @@ bp7-a1:  # answers traceable to sources, open to audit
     quote: "Data lineage and versioning between data sources, transformations and features used to train and test ML models"
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§3.8, p. 10; Table 2, p. 11"
+    locator: "§3.8, p. 10 (quote); Table 2, p. 11 lists the contents of the repro pack"
     quote: "a repro pack, a zip file with all scripts, the data sources, a record of the process, the review notes if a review ran, and the versions of the software used"
 
 bp7-a2:  # clear what a human did and what an agent did
@@ -617,7 +629,11 @@ bp8-a2:  # prove suitability before informing scientific work
     quote: "Before deploying any AI tool, editors and reviewers should first assess whether it is the most suitable and reliable means of performing the specific task"
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§7, p. 24; §6.1, p. 22: correctness was not assessed in the pilot, and users were told not to rely on the results"
+    locator: "§6.1, p. 22: correctness was not assessed in the pilot"
+    quote: "we did not systematically assess how often results were wrong, or how often users noticed"
+  - ref: rath-email-marine-agent-2026
+    stance: supports
+    locator: "§7, p. 24: production use is held back until results are checked independently"
     quote: "For production use, more independent checks of the results produced by the agent are needed."
 
 bp8-a3:  # no good general proxy for correctness in individual use
@@ -667,8 +683,12 @@ bp8-a6:  # a model does not judge its own outputs independently, nor does a same
     quote: "These considerations would still be applicable when the expert adjudicator is itself an LLM."
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§3.4, p. 8 (quote); §6.1, p. 22 and Appendix A.4, p. 40: the review agent passed a figure with an error that the user found"
+    locator: "§3.4, p. 8: the review agent starts with a fresh context and runs on the same LLM as the main agent"
     quote: "it is only independent in terms of context and may share the biases and blind spots of the LLM"
+  - ref: rath-email-marine-agent-2026
+    stance: supports
+    locator: "§6.1, p. 22 (quote); Appendix A.4, p. 40: the review agent passed a figure with an error that the user found"
+    quote: "only the user, who is the first author, spotted an error in a figure that both the main agent and the review agent had missed"
 
 bp8-a7:  # benchmark before relying on a solution, and again when the tool or the task changes
   - ref: fda-genai-medical-devices-2026
@@ -710,7 +730,7 @@ bp9-a2:  # HITL can be mandatory or optional, from in-process control to a final
     quote: "A function that acts with continuous healthcare professional (HCP) supervision is meaningfully different from a function that acts in fully autonomous fashion."
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§3.4, p. 7; Appendix B.3, p. 48: by email the user gives a final check, not in-process control"
+    locator: "§3.4, p. 7 (quote); Appendix B.3, p. 48: by email the agent asks less and decides more on its own than in chat, which leaves the user a check on the delivered result"
     quote: "this balance differs from chat-based interaction, where a question costs seconds, whereas by email it may cost hours"
 
 bp9-a5:  # stating a level is necessary but not sufficient
@@ -745,8 +765,12 @@ bp9-a5:  # stating a level is necessary but not sufficient
     quote: "Identify what organizational measures can prevent the overseer from over-relying on the AI system, including, e.g., rotating human overseer at appropriate times"
   - ref: rath-email-marine-agent-2026
     stance: qualifies
-    locator: "§3.7, p. 9 (quote); §6.1, p. 22: command approval moved from the user to a model because the medium is slow; the final human check caught an error the model review passed"
+    locator: "§3.7, p. 9: command approval moved from the user to a model because the medium is slow"
     quote: "Users are never asked to approve commands, because a question by email could easily take hours to answer."
+  - ref: rath-email-marine-agent-2026
+    stance: supports
+    locator: "§6.1, p. 22: the final human check caught an error that the model review passed"
+    quote: "only the user, who is the first author, spotted an error in a figure that both the main agent and the review agent had missed"
 
 bp9-a6:  # HITL engagement provenance recorded per BP07
   - ref: ec-art50-transparency-guidelines-2026
@@ -911,7 +935,7 @@ bp11-a4:  # an agent on a hosted model sends everything it reads to the provider
     quote: "puede procesar información de terceros abierta en el escritorio ... para finalidades no autorizadas por esos terceros, como el entrenamiento de modelos o la exfiltración a servidores externos"
   - ref: rath-email-marine-agent-2026
     stance: supports
-    locator: "§4.1, p. 15; §4.4, p. 15"
+    locator: "§4.1, p. 15 (quote); §4.4, p. 15: all email text, attachments, and results go to the external provider"
     quote: "We consider everything sent to an LLM provider as disclosed to untrusted third parties."
 
 bp11-a5:  # for an agent, the services it may send data to are a limit set in the system
