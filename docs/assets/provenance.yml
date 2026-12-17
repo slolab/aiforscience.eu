@@ -39,6 +39,10 @@ bp1-a1:  # method fit; an agent or frontier model is one option, not the default
     stance: supports
     locator: "§1 principles, p. 4; §2 recommendation 5, p. 6 (fourth version)"
     quote: "Always consider whether AI is the right and best tool for a particular task"
+  - ref: google-ai-in-science-2026
+    stance: supports
+    locator: "§4.1, p. 19: usage shares of general LLMs, agents, and specialized tools diverge at the finest task level (use, not performance)"
+    quote: "This decline in elasticity when we move from the broad tasks to granular ones suggests a strong division of labor between AI systems - they are used to perform different tasks"
 bp1-a2:  # for well-defined work, a deterministic or specialized method often fits better
   - ref: kapoor-agents-that-matter-2024
     stance: supports
@@ -802,6 +806,10 @@ bp11-a2:  # account tier and contract decide training, retention, and who else c
     stance: supports
     locator: "pp. 57-58: online service contracts do not fit the local legal regime and change unilaterally"
     quote: "los contratos no se ajustan al régimen jurídico local, los términos de los contratos cambian unilateralmente, e incluso el objeto del contrato se altera sin previo aviso"
+  - ref: google-ai-in-science-2026
+    stance: supports
+    locator: "§2.2.2, p. 9: the provider's study of research use draws on consumer accounts; enterprise accounts and opted-out traffic excluded"
+    quote: "The sample is drawn exclusively from de-identified, redacted consumer Antigravity trajectories from users who have not opted out of telemetry; Enterprise/Workspace accounts and opted-out traffic are excluded"
 bp11-a3:  # protected data goes only to a service under a fitting contract, or stays in a governed environment
   - ref: gdpr
     stance: supports
