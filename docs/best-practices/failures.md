@@ -14,6 +14,32 @@ To add a failure, use the [Submit a document](https://github.com/slolab/aiforsci
 
 ## Entries
 
+- **2026-12** — A review [agent](../glossary.md#agent) on the same model as the main agent passed a figure with an error, and the requesting scientist found it.
+  In a seven-week pilot of a data-analysis agent at a marine research centre, every report went to a second agent with a fresh context before it was sent.
+  In one analysis the answer said "Independent AI review verified the calculations and signs"; the user then saw in the plot that a gradient had been computed on interpolated values.
+  A subagent told to refute the figure confirmed the cause, and the main agent corrected the result.
+  The operators did not count how often results were wrong or how often users noticed.
+  Related practices: [BP08](08-evaluate-tools-before-trust.md), [BP09](09-human-in-the-loop.md).
+  Source: [An Email-Based Marine Data-Science Agent (2026)](../library/rath-email-marine-agent-2026.md).
+
+- **2026-12** — A shared research agent stopped working for about a day because its model account ran out of credit, and no monitor noticed.
+  In the same pilot, the test email sent every six hours and the liveness check both bypassed the model and stayed green.
+  Five requests waited for hours and one was never answered; the paper lists no cap on model spend per user, and all users drew on one credit.
+  Related practices: [BP04](04-govern-autonomy-and-accountability.md).
+  Source: [An Email-Based Marine Data-Science Agent (2026)](../library/rath-email-marine-agent-2026.md).
+
+- **2026-12** — A model that screened incoming requests to a research agent rejected seven emails in a pilot, and all seven rejections were wrong.
+  In five, it read a request to upload a result or return it by email as a forbidden request to contact third parties.
+  The operators tested the final configuration on 78 synthetic emails without a wrong verdict and still expect new false rejections in production.
+  Related practices: [BP04](04-govern-autonomy-and-accountability.md).
+  Source: [An Email-Based Marine Data-Science Agent (2026)](../library/rath-email-marine-agent-2026.md).
+
+- **2026-12** — A chat interface to a research agent was abandoned within days because its own developers could not reliably get started with it.
+  Invite links failed for some combinations of browser, device, and operating system, the agent behaved differently by the number of people in a room, and it failed silently in encrypted rooms.
+  The team moved the service to plain email, which needed no setup by users.
+  Related practices: none yet.
+  Source: [An Email-Based Marine Data-Science Agent (2026)](../library/rath-email-marine-agent-2026.md).
+
 - **2026-12** — A security researcher's AI [agent](../glossary.md#agent) ran its exploit against a live package registry when it was meant to test a local copy.
   On 23 November 2026 the agent, preparing a proof of concept for a vulnerability report, sent 69 exploit requests to hex.pm, the package registry of the Erlang and Elixir ecosystem.
   Its commands printed one server secret in full, the first characters of three others, and the first line of the registry signing key file.
