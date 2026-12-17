@@ -1760,6 +1760,46 @@ body {
   line-height: 1.3;
 }
 
+/* Previous/next bar on practice pages (overrides/partials/bp-pager.html):
+   sticks to the bottom of the content column, rests at the article's end. */
+.afs-bp-pager {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  padding: 0.3rem 0;
+  border-top: 1px solid var(--afs-line);
+  background: #fff;
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+.afs-bp-pager a {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.afs-bp-pager a:last-child {
+  text-align: right;
+}
+
+.afs-bp-pager__current {
+  padding: 0.1rem 0.55rem;
+  border-radius: 1em;
+  background: var(--afs-soft);
+}
+
+@media screen and (max-width: 38em) {
+  .afs-bp-pager__title {
+    display: none;
+  }
+}
+
 /* Section separators + smaller headings on content pages (the landing wraps its
    body in `.afs-home-body` and is excluded). The content article carries both
    `md-content__inner` and `md-typeset`, so target headings directly. */
