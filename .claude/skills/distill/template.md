@@ -37,10 +37,15 @@ Audiences: <practitioners | providers | governance, one or more>.
 
 <One sentence per tension, if any.>
 
-## Proposed changes to practices
+## Applied in this PR
 
-- [ ] <Concrete proposal, e.g. "Add this document as a source to BP5.">
-- [ ] <...>
+- <What the branch contains, as a statement, e.g. "Provenance: bp4-a3 `supports`, bp4-a6 `qualifies`.">
+- <Library index row; failures-log entry; reference pages, if any.>
+
+## For the editor
+
+- [ ] <A decision an editor has to take, e.g. "BP05, Reasons: add one sentence on ...">
+- [ ] <A page-level source line, e.g. "Add this document as a source to BP05." Give `ref`, `locator`, `note`.>
 
 ## Cautions and gaps
 
