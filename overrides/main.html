@@ -34,3 +34,9 @@
   <meta name="twitter:description" content="{{ og_desc | e }}">
   <meta name="twitter:image" content="{{ og_image }}">
 {% endblock %}
+
+{#- Previous/next bar between best practices, at the end of the article. -#}
+{% block content %}
+  {{ super() }}
+  {% include "partials/bp-pager.html" %}
+{% endblock %}

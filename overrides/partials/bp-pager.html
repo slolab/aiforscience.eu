@@ -1,0 +1,22 @@
+{#-
+  Previous/next links between best practices only, included at the end of the
+  article by main.html. A page counts as a practice when its frontmatter has
+  `practice_id`, so BP01 has no previous link, BP11 has no next link, and the
+  Failures log and other pages get no pager. The bar sticks to the bottom of
+  the viewport within the content column and comes to rest at the end of the
+  article.
+-#}
+{% if page and page.meta and page.meta.practice_id %}
+  {% set prev = page.previous_page if page.previous_page and page.previous_page.meta.practice_id else none %}
+  {% set next = page.next_page if page.next_page and page.next_page.meta.practice_id else none %}
+  {#- Total practices, counted from the nav so a new practice updates it. -#}
+  {% set ns = namespace(total=0) %}
+  {% for p in nav.pages if p.meta and p.meta.practice_id %}{% set ns.total = ns.total + 1 %}{% endfor %}
+  {% if prev or next %}
+    <nav class="afs-bp-pager" aria-label="Best practices">
+      {% if prev %}<a href="{{ prev.url | url }}" rel="prev" title="{{ prev.title | e }}">← {{ prev.meta.practice_id | replace("-", "") }}<span class="afs-bp-pager__title"> · {{ prev.title }}</span></a>{% else %}<span></span>{% endif %}
+      <span class="afs-bp-pager__current" aria-current="page">{{ page.meta.practice_id | replace("-", "") }} of {{ ns.total }}</span>
+      {% if next %}<a href="{{ next.url | url }}" rel="next" title="{{ next.title | e }}"><span class="afs-bp-pager__title">{{ next.title }} · </span>{{ next.meta.practice_id | replace("-", "") }} →</a>{% else %}<span></span>{% endif %}
+    </nav>
+  {% endif %}
+{% endif %}
