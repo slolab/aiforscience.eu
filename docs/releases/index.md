@@ -10,6 +10,14 @@ Each release receives a DOI via Zenodo.
 
 ## Past releases
 
+### v2026.12 (2027-01-01)
+
+Fifth dated snapshot.
+Eleven practices, all at `reviewed` status, with the failures log and the library that grounds them: 15 distilled sources and 76 reference works.
+BP-01, BP-02, BP-03, BP-04, BP-05, BP-06, BP-07, BP-08, BP-09, BP-10 and BP-11 moved from draft to reviewed. Eleven practices revised: BP-01, BP-02, BP-03, BP-04, BP-05, BP-06, BP-07, BP-08, BP-09, BP-10, BP-11.
+
+[GitHub release](https://github.com/slolab/aiforscience.eu/releases/tag/v2026.12)
+
 ### v2026.10 (2026-11-02)
 
 Fourth dated snapshot.
